@@ -1,0 +1,394 @@
+WordId,Yemba,French,English,nb_syllabes,tone1_num,tone2_num,tone3_num,ton1,ton2,ton3,groupe_tonal,source,Centre_FR,CentreId,longueur_mot
+1,Apa,Le sac,Bag,2,0.0,0.0,-1.0,bas,bas,aucune,1.0,YembaTones,Non défini,-1,3
+2,Apā,Le taro,Taro,2,0.0,1.0,-1.0,bas,moyen,aucune,1.0,YembaTones,Non défini,-1,4
+3,Apá,Le battant de la porte,Door leaf,2,0.0,2.0,-1.0,bas,haut,aucune,1.0,YembaTones,Non défini,-1,4
+4,Api,La pourriture,Decay,2,0.0,0.0,-1.0,bas,bas,aucune,2.0,YembaTones,Non défini,-1,3
+5,Apī,Le totem,The totem,2,0.0,1.0,-1.0,bas,moyen,aucune,2.0,YembaTones,Non défini,-1,4
+6,Atswɛt,le champs,The fields,2,0.0,0.0,-1.0,bas,bas,aucune,3.0,YembaTones,Non défini,-1,6
+7,Atswɛ́t,le glumeau du taro,Lumps,2,0.0,2.0,-1.0,bas,haut,aucune,3.0,YembaTones,Non défini,-1,7
+8,Afu',La chance,Luck,2,0.0,0.0,-1.0,bas,bas,aucune,4.0,YembaTones,Non défini,-1,4
+9,Afū',Une vallée,A valley,2,0.0,1.0,-1.0,bas,moyen,aucune,4.0,YembaTones,Non défini,-1,5
+10,Afho,Le remède,The cure,2,0.0,0.0,-1.0,bas,bas,aucune,5.0,YembaTones,Non défini,-1,4
+11,afhō,Le groupement Bafou,The Bafou group,2,0.0,1.0,-1.0,bas,moyen,aucune,5.0,YembaTones,Non défini,-1,5
+12,Aka,Réunion secrete,Secret meeting,2,0.0,0.0,-1.0,bas,bas,aucune,6.0,YembaTones,Non défini,-1,3
+13,Aká,Arbreà feuille ponceuse,Sander leaf tree,2,0.0,2.0,-1.0,bas,haut,aucune,6.0,YembaTones,Non défini,-1,4
+14,Atu',Retard de croissance,Growth retardation,2,0.0,0.0,-1.0,bas,bas,aucune,7.0,YembaTones,Non défini,-1,4
+15,Atú',Une bosse sur le dos,A bump on the back,2,0.0,2.0,-1.0,bas,haut,aucune,7.0,YembaTones,Non défini,-1,5
+16,Atū',La boite,The box,2,0.0,1.0,-1.0,bas,moyen,aucune,7.0,YembaTones,Non défini,-1,5
+17,Mbap,La viande,Meat,2,0.0,0.0,-1.0,bas,bas,aucune,8.0,YembaTones,Non défini,-1,4
+18,Ḿbáp,Ramolir au feu,Soften over fire,2,2.0,2.0,-1.0,haut,haut,aucune,8.0,YembaTones,Non défini,-1,6
+19,Mbūŋ,Le pauvre,The poor,2,0.0,1.0,-1.0,bas,moyen,aucune,9.0,YembaTones,Non défini,-1,5
+20,Ḿbúŋ,être pauvre,To be poor,2,2.0,2.0,-1.0,haut,haut,aucune,9.0,YembaTones,Non défini,-1,6
+21,Mbɛt,Le pancréa,The pancreas,2,0.0,0.0,-1.0,bas,bas,aucune,10.0,YembaTones,Non défini,-1,4
+22,Ḿbɛ́t,Traiter une maladie,Treat an illness,2,2.0,2.0,-1.0,haut,haut,aucune,10.0,YembaTones,Non défini,-1,6
+23,Ḿbɛ̄t,Porter sur le dos,Carry on the back,2,2.0,1.0,-1.0,haut,moyen,aucune,10.0,YembaTones,Non défini,-1,6
+24,Ḿbɔ́k,Avoir peur,Be afraid,2,2.0,2.0,-1.0,haut,haut,aucune,11.0,YembaTones,Non défini,-1,6
+25,Ḿbɔ̄k ,Oindre avec exagération,Anoint with exaggeration,2,2.0,1.0,-1.0,haut,moyen,aucune,11.0,YembaTones,Non défini,-1,7
+26,Mbhʉ̄,Le chien,The dog,2,0.0,1.0,-1.0,bas,moyen,aucune,12.0,YembaTones,Non défini,-1,5
+27,Ḿbhʉ́,Annoncer,Announce,2,2.0,2.0,-1.0,haut,haut,aucune,12.0,YembaTones,Non défini,-1,6
+28,Mbhi,Baton utilisé pour la semence,Stick used for seed,2,0.0,0.0,-1.0,bas,bas,aucune,13.0,YembaTones,Non défini,-1,4
+29,Ḿbhī,Semer,Sow,2,2.0,1.0,-1.0,haut,moyen,aucune,13.0,YembaTones,Non défini,-1,6
+30,Ḿbhí,Dimunuer la chaleur de l'eau,Reduce the heat of the water,2,2.0,2.0,-1.0,haut,haut,aucune,13.0,YembaTones,Non défini,-1,6
+31,Mbeŋ,La pluie,The rain,2,0.0,0.0,-1.0,bas,bas,aucune,14.0,YembaTones,Non défini,-1,4
+32,Mbēŋ,Le trou des narines,The nostril hole,2,0.0,1.0,-1.0,bas,moyen,aucune,14.0,YembaTones,Non défini,-1,5
+33,Ḿbēŋ,Lécher,Lick,2,2.0,1.0,-1.0,haut,moyen,aucune,14.0,YembaTones,Non défini,-1,6
+34,Mbǝ,Le tronc,Trunk,2,0.0,0.0,-1.0,bas,bas,aucune,15.0,YembaTones,Non défini,-1,3
+35,Ḿbǝ̄,Monter,Mount,2,2.0,1.0,-1.0,haut,moyen,aucune,15.0,YembaTones,Non défini,-1,5
+36,Mbǝ̄,Les seins,Breasts,2,0.0,1.0,-1.0,bas,moyen,aucune,15.0,YembaTones,Non défini,-1,4
+37,Mbi,les foies,Livers,2,0.0,0.0,-1.0,bas,bas,aucune,16.0,YembaTones,Non défini,-1,3
+38,Ḿbī,Tailler à bout pointu,Cut to pointy tip,2,2.0,1.0,-1.0,haut,moyen,aucune,16.0,YembaTones,Non défini,-1,5
+39,Ḿbí,Se perdre,To get lost,2,2.0,2.0,-1.0,haut,haut,aucune,16.0,YembaTones,Non défini,-1,5
+40,Mbí,L'ingredient principale d'un remède,The main ingredient of a remedy,2,0.0,2.0,-1.0,bas,haut,aucune,16.0,YembaTones,Non défini,-1,4
+41,Mbīŋ,La forêt,The forest,2,0.0,1.0,-1.0,bas,moyen,aucune,17.0,YembaTones,Non défini,-1,5
+42,Ḿbīŋ ,Révenir,To come back,2,2.0,1.0,-1.0,haut,moyen,aucune,17.0,YembaTones,Non défini,-1,7
+43,Mbaŋ,Le noyau,The core,2,0.0,0.0,-1.0,bas,bas,aucune,18.0,YembaTones,Non défini,-1,4
+44,Ḿbāŋ,Mûrir,Mature,2,2.0,1.0,-1.0,haut,moyen,aucune,18.0,YembaTones,Non défini,-1,6
+45,̄Mbo,Les œufs,Eggs,2,0.0,0.0,-1.0,bas,bas,aucune,19.0,YembaTones,Non défini,-1,4
+46,Ḿbō,Rencontrer/être complet,Meet/be complete,2,2.0,1.0,-1.0,haut,moyen,aucune,19.0,YembaTones,Non défini,-1,5
+47,Mbɛ,Sorte de maladie zonale,Kind of zonal disease,2,0.0,0.0,-1.0,bas,bas,aucune,20.0,YembaTones,Non défini,-1,3
+48,Mbɛ̄,Les laves d'hannetton,Chafer larvae,2,0.0,1.0,-1.0,bas,moyen,aucune,20.0,YembaTones,Non défini,-1,4
+49,Ḿbɛ́,Ramasser ou prendre,Pick up or take,2,2.0,2.0,-1.0,haut,haut,aucune,20.0,YembaTones,Non défini,-1,5
+50,Ndaŋ,L'impératif/fermeté,The imperative/firmness,2,0.0,0.0,-1.0,bas,bas,aucune,21.0,YembaTones,Non défini,-1,4
+51,Ndāŋ,la boite cylindrique,the cylindrical box,2,0.0,1.0,-1.0,bas,moyen,aucune,21.0,YembaTones,Non défini,-1,5
+52,Ńdáŋ,Aller au positif,Go positive,2,2.0,2.0,-1.0,haut,haut,aucune,21.0,YembaTones,Non défini,-1,6
+53,Ndeŋ,Le bambou,Bamboo,2,0.0,0.0,-1.0,bas,bas,aucune,22.0,YembaTones,Non défini,-1,4
+54,Ńdēŋ,Vigner,Vine,2,2.0,1.0,-1.0,haut,moyen,aucune,22.0,YembaTones,Non défini,-1,6
+55,Ńdéŋ,Aller sans destination,Going without a destination,2,2.0,2.0,-1.0,haut,haut,aucune,22.0,YembaTones,Non défini,-1,6
+56,Ndu,Le marigot,The backwater,2,0.0,0.0,-1.0,bas,bas,aucune,23.0,YembaTones,Non défini,-1,3
+57,Ńdū,S'exciter/gonfler,Get excited/puff up,2,2.0,1.0,-1.0,haut,moyen,aucune,23.0,YembaTones,Non défini,-1,5
+58,Ndʉɔ,Le sexe de la femme,The woman's sex,2,0.0,0.0,-1.0,bas,bas,aucune,24.0,YembaTones,Non défini,-1,4
+59,Ndʉɔ̄,Sorte de chauve-souris/le singulier  cʼest andʉ̄ɔ ,Kind of bat/the singular is andʉ̄ɔ,2,0.0,1.0,-1.0,bas,moyen,aucune,24.0,YembaTones,Non défini,-1,5
+60,Ńdʉɔ́,Se heurter et être blesser par  un morceau d'arbre,Hitting and being injured by a piece of tree,2,2.0,2.0,-1.0,haut,haut,aucune,24.0,YembaTones,Non défini,-1,6
+61,Ndo,Le sommet,The top,2,0.0,0.0,-1.0,bas,bas,aucune,25.0,YembaTones,Non défini,-1,3
+62,Ndō,Le mari,The husband,2,0.0,1.0,-1.0,bas,moyen,aucune,25.0,YembaTones,Non défini,-1,4
+63,Ńdó,Croquer,Crunch,2,2.0,2.0,-1.0,haut,haut,aucune,25.0,YembaTones,Non défini,-1,5
+65,Ndɔ,La malédiction,The curse,2,0.0,0.0,-1.0,bas,bas,aucune,26.0,YembaTones,Non défini,-1,3
+66,Ndɔ̄,La quemande,The begging,2,0.0,1.0,-1.0,bas,moyen,aucune,26.0,YembaTones,Non défini,-1,4
+67,Ńdɔ́,Démander,Ask,2,2.0,2.0,-1.0,haut,haut,aucune,26.0,YembaTones,Non défini,-1,5
+68,Ndɛ,Les grellots,The bells,2,0.0,0.0,-1.0,bas,bas,aucune,27.0,YembaTones,Non défini,-1,3
+69,Ńdɛ̄,Passer / faire avec lenteur,Pass / do slowly,2,2.0,1.0,-1.0,haut,moyen,aucune,27.0,YembaTones,Non défini,-1,5
+70,Ńdɛ̄',Répondre de ses actes ,Answer for your actions,2,2.0,1.0,-1.0,haut,moyen,aucune,149.0,YembaTones,Non défini,-1,6
+71,Ńdɛ́',ne(marque de negation absolue),Not,2,2.0,2.0,-1.0,haut,haut,aucune,149.0,YembaTones,Non défini,-1,6
+72,Ndɔ̄ŋ,La boite,The box,2,0.0,1.0,-1.0,bas,moyen,aucune,28.0,YembaTones,Non défini,-1,5
+73,Ndɔ́ŋ,Le paresseux,Lazy,2,0.0,2.0,-1.0,bas,haut,aucune,28.0,YembaTones,Non défini,-1,5
+74,Ńdɔ́ŋ,être gluant,To be slimy,2,2.0,2.0,-1.0,haut,haut,aucune,28.0,YembaTones,Non défini,-1,6
+75,Ndʉ',Le tambour en forme de statuette,The statuette-shaped drum,2,0.0,0.0,-1.0,bas,bas,aucune,29.0,YembaTones,Non défini,-1,4
+76,Ńdʉ̄',Refuser,Refuse,2,2.0,1.0,-1.0,haut,moyen,aucune,29.0,YembaTones,Non défini,-1,6
+77,Ndǝ,Le vampire,The vampire,2,0.0,0.0,-1.0,bas,bas,aucune,30.0,YembaTones,Non défini,-1,3
+78,Ńdǝ̄,être sucré,To be sweet,2,2.0,1.0,-1.0,haut,moyen,aucune,30.0,YembaTones,Non défini,-1,5
+79,Ńdǝ́,Raisonner,Reason,2,2.0,2.0,-1.0,haut,haut,aucune,30.0,YembaTones,Non défini,-1,5
+80,Ńda,Patience,Patience,2,2.0,0.0,-1.0,haut,bas,aucune,31.0,YembaTones,Non défini,-1,4
+81,Ńdā,Pleurer,Cry,2,2.0,1.0,-1.0,haut,moyen,aucune,31.0,YembaTones,Non défini,-1,5
+82,Ńdá,Préparer,Cook,2,2.0,2.0,-1.0,haut,haut,aucune,31.0,YembaTones,Non défini,-1,5
+83,Nta,La branche d'arbre,The tree branch,2,0.0,0.0,-1.0,bas,bas,aucune,32.0,YembaTones,Non défini,-1,3
+84,Ntā,La cuisse,Thigh,2,0.0,1.0,-1.0,bas,moyen,aucune,32.0,YembaTones,Non défini,-1,4
+85,Ńtá,Déviner,Guess,2,2.0,2.0,-1.0,haut,haut,aucune,32.0,YembaTones,Non défini,-1,5
+86,Ńtā,Caller / rester definitivement,Call/stay definitely,2,2.0,1.0,-1.0,haut,moyen,aucune,32.0,YembaTones,Non défini,-1,5
+87,Ntaŋ,La cambuse,Galley,2,0.0,0.0,-1.0,bas,bas,aucune,33.0,YembaTones,Non défini,-1,4
+88,Ńtāŋ,Résister,Resist,2,2.0,1.0,-1.0,haut,moyen,aucune,33.0,YembaTones,Non défini,-1,6
+89,Ńtáŋ,Marchander/négocier le pris,Haggle/negotiate the price,2,2.0,2.0,-1.0,haut,haut,aucune,33.0,YembaTones,Non défini,-1,6
+90,Ńtɔ́,Soutenir avec un tuteur,Defend with a tutor,2,2.0,2.0,-1.0,haut,haut,aucune,34.0,YembaTones,Non défini,-1,5
+91,Ntɔ̄,Une des trois pierre du foyer,One of the three hearth stones,2,0.0,1.0,-1.0,bas,moyen,aucune,34.0,YembaTones,Non défini,-1,4
+92,Ńtɔ̄,Bruler,Burn,2,2.0,1.0,-1.0,haut,moyen,aucune,34.0,YembaTones,Non défini,-1,5
+93,Ntɔɔ,Le brûleur,The burner,2,0.0,0.0,-1.0,bas,bas,aucune,35.0,YembaTones,Non défini,-1,4
+94,Ntɔŋ,Le bourgeon/cordon ombilical,The bud/Umbilical cord,2,0.0,0.0,-1.0,bas,bas,aucune,36.0,YembaTones,Non défini,-1,4
+95,Ntɔ̄ŋ,Le cou,The neck,2,0.0,1.0,-1.0,bas,moyen,aucune,36.0,YembaTones,Non défini,-1,5
+96,Ńtɔ́ŋ,Lire / encore appeler,Read / call again,2,2.0,2.0,-1.0,haut,haut,aucune,36.0,YembaTones,Non défini,-1,6
+97,Ntā',Le porte monnaie,wallet,2,0.0,1.0,-1.0,bas,moyen,aucune,37.0,YembaTones,Non défini,-1,5
+98,Ńtā',Fouiller,Dig,2,2.0,1.0,-1.0,haut,moyen,aucune,37.0,YembaTones,Non défini,-1,6
+99,Ńtá',Déborder quelqu'un en route,Pass someone on the road,2,2.0,2.0,-1.0,haut,haut,aucune,37.0,YembaTones,Non défini,-1,6
+100,Ntǝ̄,Le coeur,The heart,2,0.0,1.0,-1.0,bas,moyen,aucune,38.0,YembaTones,Non défini,-1,4
+101,Ńtǝ̄,Avoir la force / encore dure,Have the strength / still hard,2,2.0,1.0,-1.0,haut,moyen,aucune,38.0,YembaTones,Non défini,-1,5
+102,Ntɛ̄,Morceau de baton pour fouetter,Piece of stick for whipping,2,0.0,1.0,-1.0,bas,moyen,aucune,39.0,YembaTones,Non défini,-1,4
+103,Ńtɛ̄,Traiter / guerir quelqu'un,Treat/heal someone,2,2.0,1.0,-1.0,haut,moyen,aucune,39.0,YembaTones,Non défini,-1,5
+104,Ntɛ́ɛ́,Barrière invisible contre les sorcier,Invisible barrier against sorcerers,2,0.0,2.0,-1.0,bas,haut,aucune,39.0,YembaTones,Non défini,-1,6
+105,Ńtɔ́k,Passer à un endroit,Skip to a location,2,2.0,2.0,-1.0,haut,haut,aucune,40.0,YembaTones,Non défini,-1,6
+106,Ncuŋ,Purger quelqu'un,Purge someone,2,0.0,0.0,-1.0,bas,bas,aucune,41.0,YembaTones,Non défini,-1,4
+107,Ńcúŋ,Attacher en noeud,Tie in a knot,2,2.0,2.0,-1.0,haut,haut,aucune,41.0,YembaTones,Non défini,-1,6
+108,Ncu,La guerre,The war,2,0.0,0.0,-1.0,bas,bas,aucune,42.0,YembaTones,Non défini,-1,3
+109,Ncū,L'entrée du marché,Market entrance,2,0.0,1.0,-1.0,bas,moyen,aucune,42.0,YembaTones,Non défini,-1,4
+110,Ńcú,Déscendre une colline,Go down a hill,2,2.0,2.0,-1.0,haut,haut,aucune,42.0,YembaTones,Non défini,-1,5
+111,Ncɔ',La Peure /le perreux,Fear,2,0.0,0.0,-1.0,bas,bas,aucune,43.0,YembaTones,Non défini,-1,4
+112,Ńcɔ̄',Tremper dans la sauce / le fait d'avoir peur,Dip in sauce/Be afraid,2,2.0,1.0,-1.0,haut,moyen,aucune,43.0,YembaTones,Non défini,-1,6
+113,Ńcɔ̄k,Se gater,Go bad,2,2.0,1.0,-1.0,haut,moyen,aucune,44.0,YembaTones,Non défini,-1,6
+114,Ńcɔ́k,Gronder,Scold,2,2.0,2.0,-1.0,haut,haut,aucune,44.0,YembaTones,Non défini,-1,6
+115,Ncɔ̄k,Les grondements,The rumblings,2,0.0,1.0,-1.0,bas,moyen,aucune,44.0,YembaTones,Non défini,-1,5
+116,Ntsɔ',Les cheveux,The hair,2,0.0,0.0,-1.0,bas,bas,aucune,45.0,YembaTones,Non défini,-1,5
+117,Ńtsɔ́' ,Ouvrir,Open,2,2.0,2.0,-1.0,haut,haut,aucune,45.0,YembaTones,Non défini,-1,8
+118,Ńtsók,Piquer,Poke,2,2.0,2.0,-1.0,haut,haut,aucune,46.0,YembaTones,Non défini,-1,7
+119,Ńtsōk,Cracher,Spit,2,2.0,1.0,-1.0,haut,moyen,aucune,46.0,YembaTones,Non défini,-1,7
+120,Ntswhi,L'homonyme,The namesake,2,0.0,0.0,-1.0,bas,bas,aucune,47.0,YembaTones,Non défini,-1,6
+121,Ńtswhí,Grandir,To grow,2,2.0,2.0,-1.0,haut,haut,aucune,47.0,YembaTones,Non défini,-1,8
+122,Ńtswhī,Donner un nom,Give a name,2,2.0,1.0,-1.0,haut,moyen,aucune,47.0,YembaTones,Non défini,-1,8
+123,Ntshi,L'eau,Water,2,0.0,0.0,-1.0,bas,bas,aucune,48.0,YembaTones,Non défini,-1,5
+124,Ńtshí,S'arreter,To halt,2,2.0,2.0,-1.0,haut,haut,aucune,48.0,YembaTones,Non défini,-1,7
+125,Ntshí,La taille / la distance,Size/distance,2,0.0,2.0,-1.0,bas,haut,aucune,48.0,YembaTones,Non défini,-1,6
+126,Ntshɛ,Le beau père,Step-father,2,0.0,0.0,-1.0,bas,bas,aucune,49.0,YembaTones,Non défini,-1,5
+127,Ntshɛ́,L'orphelinage,The orphanage,2,0.0,2.0,-1.0,bas,haut,aucune,49.0,YembaTones,Non défini,-1,6
+128,Ńtshɛ̄,Semer en repiquant,Transplanting seeds,2,2.0,1.0,-1.0,haut,moyen,aucune,49.0,YembaTones,Non défini,-1,7
+129,Ntsɔ́ŋ,Le bandit,The bandit,2,0.0,2.0,-1.0,bas,haut,aucune,50.0,YembaTones,Non défini,-1,6
+130,Ńtsɔ́ŋ,Faire l'amour à une femme,Making love to a woman,2,2.0,2.0,-1.0,haut,haut,aucune,50.0,YembaTones,Non défini,-1,7
+131,Ntswīŋ,Le bois,Wood,2,0.0,1.0,-1.0,bas,moyen,aucune,51.0,YembaTones,Non défini,-1,7
+132,Ńtswīŋ,Maudire / le fait de porter un accoutrement pour une  danse précise,Curse/To the holding of dance,2,2.0,1.0,-1.0,haut,moyen,aucune,51.0,YembaTones,Non défini,-1,8
+133,Ntsap,Un tour,A round,2,0.0,0.0,-1.0,bas,bas,aucune,52.0,YembaTones,Non défini,-1,5
+134,Ńtsáp,Rester sans accoucher ou douter de,Unable to procreate,2,2.0,2.0,-1.0,haut,haut,aucune,52.0,YembaTones,Non défini,-1,7
+135,Ńtsāp,Douter de,Doubt,2,2.0,1.0,-1.0,haut,moyen,aucune,52.0,YembaTones,Non défini,-1,7
+136,Ntsem,La confidentialité,Confidentiality,2,0.0,0.0,-1.0,bas,bas,aucune,53.0,YembaTones,Non défini,-1,5
+137,Ńtsēm,Melanger,Mix,2,2.0,1.0,-1.0,haut,moyen,aucune,53.0,YembaTones,Non défini,-1,7
+138,Ntsɔp,La dizaine,The dozen,2,0.0,0.0,-1.0,bas,bas,aucune,54.0,YembaTones,Non défini,-1,5
+139,Ńtsɔ̄p,Féticher un cadavre,Fetishize a corpse,2,2.0,1.0,-1.0,haut,moyen,aucune,54.0,YembaTones,Non défini,-1,7
+140,Ńtēm,Cogner avec le marteau,Hitting with the hammer,2,2.0,1.0,-1.0,haut,moyen,aucune,55.0,YembaTones,Non défini,-1,6
+141,Ńtém,Cogner avec un angin,Hitting with an angina,2,2.0,2.0,-1.0,haut,haut,aucune,55.0,YembaTones,Non défini,-1,6
+142,Nzɔŋ,Le téroriste,The terrorist,2,0.0,0.0,-1.0,bas,bas,aucune,56.0,YembaTones,Non défini,-1,4
+143,Nzɔ̄ŋ,Le bic ou le  ou le morceau d'arbre pointu,The pen or the pointed piece of tree,2,0.0,1.0,-1.0,bas,moyen,aucune,56.0,YembaTones,Non défini,-1,5
+144,Ńzɔ́ŋ,Rater une cible,Miss a target,2,2.0,2.0,-1.0,haut,haut,aucune,56.0,YembaTones,Non défini,-1,6
+145,Ńzɔ̄ŋ,Discuter une portion,Discuss a portion,2,2.0,1.0,-1.0,haut,moyen,aucune,56.0,YembaTones,Non défini,-1,6
+146,Nzáŋ,Le balafon,The balafon,2,0.0,2.0,-1.0,bas,haut,aucune,57.0,YembaTones,Non défini,-1,5
+147,Ńzāŋ,Dimunuer les feuilles sur un epi de Maïs,Reduce the leaves on an ear of corn,2,2.0,1.0,-1.0,haut,moyen,aucune,57.0,YembaTones,Non défini,-1,6
+148,Nzeŋ,Le penis /les noyaux du pénis,The penis/the nuclei of the penis,2,0.0,0.0,-1.0,bas,bas,aucune,58.0,YembaTones,Non défini,-1,4
+149,Nzēŋ,Les Noms,The names,2,0.0,1.0,-1.0,bas,moyen,aucune,58.0,YembaTones,Non défini,-1,5
+150,Ńzēŋ,Tourner pour rendre solide,Turn to make solid,2,2.0,1.0,-1.0,haut,moyen,aucune,58.0,YembaTones,Non défini,-1,6
+151,Ńzéŋ,Danser,To dance,2,2.0,2.0,-1.0,haut,haut,aucune,58.0,YembaTones,Non défini,-1,6
+156,Sésá,Les ciseaux,Scissors,2,2.0,2.0,-1.0,haut,haut,aucune,61.0,YembaTones,Non défini,-1,6
+157,Sésā,Insecte coupeuse,Cutting insect,2,2.0,1.0,-1.0,haut,moyen,aucune,61.0,YembaTones,Non défini,-1,6
+158,Ésā',Arracher,Snatch,2,2.0,1.0,-1.0,haut,moyen,aucune,62.0,YembaTones,Non défini,-1,6
+159,Ésá',Germer,Germinate,2,2.0,2.0,-1.0,haut,haut,aucune,62.0,YembaTones,Non défini,-1,6
+160,Lekwɛt,Lutte,Fight,2,0.0,0.0,-1.0,bas,bas,aucune,63.0,YembaTones,Non défini,-1,6
+161,Lekwɛ̄t,Montagne,Mountain,2,0.0,1.0,-1.0,bas,moyen,aucune,63.0,YembaTones,Non défini,-1,7
+162,Lelūŋ,Porter le deuil,Mourn,2,0.0,1.0,-1.0,bas,moyen,aucune,64.0,YembaTones,Non défini,-1,6
+163,Lelúŋ,Radio,Radio,2,0.0,2.0,-1.0,bas,haut,aucune,64.0,YembaTones,Non défini,-1,6
+164,Lepé,Loi,Law,2,0.0,2.0,-1.0,bas,haut,aucune,65.0,YembaTones,Non défini,-1,5
+165,Lepe ,Monter,Mount,2,0.0,0.0,-1.0,bas,bas,aucune,65.0,YembaTones,Non défini,-1,5
+166,Lepē,Sein,Breast,2,0.0,1.0,-1.0,bas,moyen,aucune,65.0,YembaTones,Non défini,-1,5
+167,Lepfū' ,Découper,Cut up,2,0.0,1.0,-1.0,bas,moyen,aucune,66.0,YembaTones,Non défini,-1,8
+168,Lepfu',Mortier,Mortar,2,0.0,0.0,-1.0,bas,bas,aucune,66.0,YembaTones,Non défini,-1,6
+169,Lesɔŋ ,Dent,Tooth,2,0.0,0.0,-1.0,bas,bas,aucune,67.0,YembaTones,Non défini,-1,6
+170,Lesɔ̄ŋ ,Goutière,Gutter,2,0.0,1.0,-1.0,bas,moyen,aucune,67.0,YembaTones,Non défini,-1,7
+171,Leta ,Caler,Stall,2,0.0,0.0,-1.0,bas,bas,aucune,68.0,YembaTones,Non défini,-1,5
+172,Letā ,Déviner,Guess,2,0.0,1.0,-1.0,bas,moyen,aucune,68.0,YembaTones,Non défini,-1,6
+173,Letá ,Piège,Trap,2,0.0,2.0,-1.0,bas,haut,aucune,68.0,YembaTones,Non défini,-1,6
+174,Letɔ̄ŋ  ,Lire,To read,2,0.0,1.0,-1.0,bas,moyen,aucune,69.0,YembaTones,Non défini,-1,8
+175,Letɔŋ ,Nombril,Navel,2,0.0,0.0,-1.0,bas,bas,aucune,69.0,YembaTones,Non défini,-1,6
+176,Letɔ́ŋ ,Plume,Feather,2,0.0,2.0,-1.0,bas,haut,aucune,69.0,YembaTones,Non défini,-1,7
+177,Lewhʉ̄ ,Deuil,Grief,2,0.0,1.0,-1.0,bas,moyen,aucune,70.0,YembaTones,Non défini,-1,7
+178,Lewhʉ ,Tomber ,To fall,2,0.0,0.0,-1.0,bas,bas,aucune,70.0,YembaTones,Non défini,-1,6
+179,Ḿbāʼ ,Basculer,To fall over,2,2.0,1.0,-1.0,haut,moyen,aucune,71.0,YembaTones,Non défini,-1,7
+180,Mbāʼ ,Brousse,Bush,2,0.0,1.0,-1.0,bas,moyen,aucune,71.0,YembaTones,Non défini,-1,6
+181,Ḿbáʼ ,Tisser,Weave,2,2.0,2.0,-1.0,haut,haut,aucune,71.0,YembaTones,Non défini,-1,7
+182,Mefɔ̄ ,Graisse,Fat,2,0.0,1.0,-1.0,bas,moyen,aucune,72.0,YembaTones,Non défini,-1,6
+183,Mefɔ ,Les chefs,Chiefs,2,0.0,0.0,-1.0,bas,bas,aucune,72.0,YembaTones,Non défini,-1,5
+184,Meláŋ ,Les chaussures ,Shoes,2,0.0,2.0,-1.0,bas,haut,aucune,73.0,YembaTones,Non défini,-1,7
+185,Melaŋ ,Potion fait à base dʼune herbe,special paste for some traditional rites,2,0.0,0.0,-1.0,bas,bas,aucune,73.0,YembaTones,Non défini,-1,6
+186,Menū,Les serpents,Snakes,2,0.0,1.0,-1.0,bas,moyen,aucune,74.0,YembaTones,Non défini,-1,5
+187,Menu ,Les affaires,Business,2,0.0,0.0,-1.0,bas,bas,aucune,74.0,YembaTones,Non défini,-1,5
+188,Mvɛt ,Haillon,Haillon,2,0.0,0.0,-1.0,bas,bas,aucune,75.0,YembaTones,Non défini,-1,5
+189,Ḿvɛ́t ,Sʼéclater,Burst,2,2.0,2.0,-1.0,haut,haut,aucune,75.0,YembaTones,Non défini,-1,7
+190,Ḿvɛ̄t ,Trembler,Tremble,2,2.0,1.0,-1.0,haut,moyen,aucune,75.0,YembaTones,Non défini,-1,7
+191,Ńchʉ̄ ,Repasser,Iron,2,2.0,1.0,-1.0,haut,moyen,aucune,76.0,YembaTones,Non défini,-1,7
+192,Nchʉ́ ,Saleté,Dirt,2,0.0,2.0,-1.0,bas,haut,aucune,76.0,YembaTones,Non défini,-1,6
+193,Ńcʉ́ʼ ,Se metamorphoser,Metamorphose,2,2.0,2.0,-1.0,haut,haut,aucune,77.0,YembaTones,Non défini,-1,7
+194,Ńcʉ̄ʼ ,Tamiser,To sieve,2,2.0,1.0,-1.0,haut,moyen,aucune,77.0,YembaTones,Non défini,-1,7
+195,Ndap ,Fil,Thread,2,0.0,0.0,-1.0,bas,bas,aucune,78.0,YembaTones,Non défini,-1,5
+196,Ńdáp ,Sans  saveur,Be bland,2,2.0,2.0,-1.0,haut,haut,aucune,78.0,YembaTones,Non défini,-1,7
+197,Ńtí ,écrire,Write,2,2.0,2.0,-1.0,haut,haut,aucune,79.0,YembaTones,Non défini,-1,6
+198,Ńtī ,Découper,carve,2,2.0,1.0,-1.0,haut,moyen,aucune,79.0,YembaTones,Non défini,-1,6
+199,Ntí ,Qualité,Quality,2,0.0,2.0,-1.0,bas,haut,aucune,79.0,YembaTones,Non défini,-1,5
+200,Ńzáʼ ,Couper,Cut,2,2.0,2.0,-1.0,haut,haut,aucune,80.0,YembaTones,Non défini,-1,7
+201,Ńzāʼ ,Vanner,Vanner,2,2.0,1.0,-1.0,haut,moyen,aucune,80.0,YembaTones,Non défini,-1,7
+202,Ŋkāp ,Argent,Money,2,0.0,1.0,-1.0,bas,moyen,aucune,81.0,YembaTones,Non défini,-1,6
+203,Ŋ́káp ,Ceuillir,Pick,2,2.0,2.0,-1.0,haut,haut,aucune,81.0,YembaTones,Non défini,-1,7
+204,Ŋ́kʉ̄p ,Creuser,Dig,2,2.0,1.0,-1.0,haut,moyen,aucune,82.0,YembaTones,Non défini,-1,7
+205,Seŋ ,Oiseau,Bird,1,0.0,,-1.0,bas,,aucune,83.0,YembaTones,Non défini,-1,4
+206,Séŋ ,Gourdin,Bludgeon,1,2.0,,-1.0,haut,,aucune,83.0,YembaTones,Non défini,-1,5
+207,mba,Concession,Housing estate,2,0.0,0.0,-1.0,bas,bas,aucune,84.0,YembaTones,Non défini,-1,3
+208,mbā,Foureau,Sheath,2,0.0,1.0,-1.0,bas,moyen,aucune,84.0,YembaTones,Non défini,-1,4
+209,mbɔ,Avec/et (conjonction),with/and,2,0.0,0.0,-1.0,bas,bas,aucune,85.0,YembaTones,Non défini,-1,3
+211,mbɔ̄,âme/Créateur / destin,soul/Creator/all (destiny),2,0.0,1.0,-1.0,bas,moyen,aucune,85.0,YembaTones,Non défini,-1,4
+212,lecɔp,Empoisonner / Mettre un fetiche /diffamer, Poison/make a fetish of prohibition/defame,2,0.0,0.0,-1.0,bas,bas,aucune,86.0,YembaTones,Non défini,-1,5
+213,lecɔ̄p ,Aller tout droit,Go straight,2,0.0,1.0,-1.0,bas,moyen,aucune,86.0,YembaTones,Non défini,-1,7
+214,lecu',Aboiment/aboyer,barking/bark,2,0.0,0.0,-1.0,bas,bas,aucune,87.0,YembaTones,Non défini,-1,5
+215,lecū',Hacher/Casser/Fendre,Chop/Break/Split,2,0.0,1.0,-1.0,bas,moyen,aucune,87.0,YembaTones,Non défini,-1,6
+216,lecuŋ,Purger,To purge,2,0.0,0.0,-1.0,bas,bas,aucune,88.0,YembaTones,Non défini,-1,5
+217,lecūŋ,Faire un noeud / noeud héron,To tie a knot/heron knot,2,0.0,1.0,-1.0,bas,moyen,aucune,88.0,YembaTones,Non défini,-1,6
+218,ndo,Dessus/sommet/semence d'oignon/milieu du cran, Over/seed yam/Middle of the head,2,0.0,0.0,-1.0,bas,bas,aucune,89.0,YembaTones,Non défini,-1,3
+219,ndō,Mari,Husband,2,0.0,1.0,-1.0,bas,moyen,aucune,89.0,YembaTones,Non défini,-1,4
+220,lefa,Se tromper/avoir tort ,Be mistaken/Be wrong,2,0.0,0.0,-1.0,bas,bas,aucune,90.0,YembaTones,Non défini,-1,4
+221,lefā,Arroser/asperger,Spray/watch,2,0.0,1.0,-1.0,bas,moyen,aucune,90.0,YembaTones,Non défini,-1,5
+222,lefá,Huit,Eight,2,0.0,2.0,-1.0,bas,haut,aucune,90.0,YembaTones,Non défini,-1,5
+223,lefak,Se parer d'un coup sec/briser, separate with a snap/break,2,0.0,0.0,-1.0,bas,bas,aucune,91.0,YembaTones,Non défini,-1,5
+224,lefāk,Jumeau,Twin,2,0.0,1.0,-1.0,bas,moyen,aucune,91.0,YembaTones,Non défini,-1,6
+225,lefaŋ,Tonnerre,Thunder,2,0.0,0.0,-1.0,bas,bas,aucune,92.0,YembaTones,Non défini,-1,5
+226,lefāŋ,Etre grand/large/s'agrandir/grossir/se vanter,Expand/arge (wide)/extended (wide)/stoop,2,0.0,1.0,-1.0,bas,moyen,aucune,92.0,YembaTones,Non défini,-1,6
+227,afē,Pression,Pressure,2,0.0,1.0,-1.0,bas,moyen,aucune,93.0,YembaTones,Non défini,-1,4
+228,afe,Constipation,Constipation,2,0.0,0.0,-1.0,bas,bas,aucune,93.0,YembaTones,Non défini,-1,3
+229,afé,Tibia,Shin,2,0.0,2.0,-1.0,bas,haut,aucune,93.0,YembaTones,Non défini,-1,4
+230,lefem,Moisir/être sale,To mold/To be dirty,2,0.0,0.0,-1.0,bas,bas,aucune,94.0,YembaTones,Non défini,-1,5
+231,lefém ,Bois sacré de la forêt,Wood (forest) sacredness of chieftainship,2,0.0,2.0,-1.0,bas,haut,aucune,94.0,YembaTones,Non défini,-1,7
+232,lefēm,S'etouffer ,Choking,2,0.0,1.0,-1.0,bas,moyen,aucune,94.0,YembaTones,Non défini,-1,6
+233,afeŋ,Fausse termitière,Termite mound,2,0.0,0.0,-1.0,bas,bas,aucune,95.0,YembaTones,Non défini,-1,4
+234,aféŋ,Blessure,Injury,2,0.0,2.0,-1.0,bas,haut,aucune,95.0,YembaTones,Non défini,-1,5
+235,lefɛt,S'occuper d'une femme qui a accouché,Care for a woman who just gave birth,2,0.0,0.0,-1.0,bas,bas,aucune,96.0,YembaTones,Non défini,-1,5
+236,lefɛ̄t,Bourrer/boucher hermétiquement,Sealing it,2,0.0,1.0,-1.0,bas,moyen,aucune,96.0,YembaTones,Non défini,-1,6
+237,lefho,Asperger,To sprinkle,2,0.0,0.0,-1.0,bas,bas,aucune,97.0,YembaTones,Non défini,-1,5
+238,lefhō,Provenir /fouiller en profondeur,To come from/To delve deeply,2,0.0,1.0,-1.0,bas,moyen,aucune,97.0,YembaTones,Non défini,-1,6
+239,lefɔ,Royauté/Dynastie,Dynasty,2,0.0,0.0,-1.0,bas,bas,aucune,98.0,YembaTones,Non défini,-1,4
+240,lefɔ̄,être gras,Be bold,2,0.0,1.0,-1.0,bas,moyen,aucune,98.0,YembaTones,Non défini,-1,5
+241,afu',Trouvaille,Find,2,0.0,0.0,-1.0,bas,bas,aucune,99.0,YembaTones,Non défini,-1,4
+242,afū',Vallée,Valley,2,0.0,1.0,-1.0,bas,moyen,aucune,99.0,YembaTones,Non défini,-1,5
+243,legap,Distribuer,Distribute (leave),2,0.0,0.0,-1.0,bas,bas,aucune,100.0,YembaTones,Non défini,-1,5
+244,ŋgap,Semaine,Week,2,0.0,0.0,-1.0,bas,bas,aucune,101.0,YembaTones,Non défini,-1,4
+245,ŋgāp ,Poule,Chicken,2,0.0,1.0,-1.0,bas,moyen,aucune,101.0,YembaTones,Non défini,-1,6
+246,legapté,Aisselle,Axilla,3,0.0,0.0,2.0,bas,bas,haut,102.0,YembaTones,Non défini,-1,8
+247,legapte,Repartir,Dispatche (leave),3,0.0,0.0,0.0,bas,bas,bas,102.0,YembaTones,Non défini,-1,7
+248,ŋghi,Voix/son,Voice/Sound,2,0.0,0.0,-1.0,bas,bas,aucune,103.0,YembaTones,Non défini,-1,4
+249,nghī,Fumée,Smoke,2,0.0,1.0,-1.0,bas,moyen,aucune,103.0,YembaTones,Non défini,-1,5
+250,ŋgwen,Rebord,Ledge surface,2,0.0,0.0,-1.0,bas,bas,aucune,104.0,YembaTones,Non défini,-1,5
+251,̀ŋgwéŋ,Récipient/ustensile en faisant office de mortier ou marmite,container/utensil serving as a mortar or pot,2,0.0,2.0,-1.0,bas,haut,aucune,104.0,YembaTones,Non défini,-1,7
+252,ŋgwɛ́t ,Manche de couteau /manche de matchette,Knife handle/matchet handle,2,0.0,2.0,-1.0,bas,haut,aucune,105.0,YembaTones,Non défini,-1,7
+253,ŋgwɛ̄t,Sorte d'igname(nom),Type of yam(name),2,0.0,1.0,-1.0,bas,moyen,aucune,105.0,YembaTones,Non défini,-1,6
+254,leká,Sifflet,Whistle,2,0.0,2.0,-1.0,bas,haut,aucune,106.0,YembaTones,Non défini,-1,5
+255,leka,Jurer,Swear,2,0.0,0.0,-1.0,bas,bas,aucune,106.0,YembaTones,Non défini,-1,4
+256,lekā,être fatigué|fatigue|mâcher,Be tired/Depression (fatigue)/Chew,2,0.0,1.0,-1.0,bas,moyen,aucune,106.0,YembaTones,Non défini,-1,5
+257,lekak,Proférer des menaces/envisager avec enthousiasme,uttering threats/consider enthusiastically (project),2,0.0,0.0,-1.0,bas,bas,aucune,107.0,YembaTones,Non défini,-1,5
+258,lekāk,Se rejouir/fêter/celébrer/ joie/fête,Celebrate/Joie,2,0.0,1.0,-1.0,bas,moyen,aucune,107.0,YembaTones,Non défini,-1,6
+259,ŋkak,Coiffure,Hairstyle,2,0.0,0.0,-1.0,bas,bas,aucune,108.0,YembaTones,Non défini,-1,4
+260,ŋkák,Arête,Arête,2,0.0,2.0,-1.0,bas,haut,aucune,108.0,YembaTones,Non défini,-1,5
+261,ŋka',Torche de bambou,Bamboo torch,2,0.0,0.0,-1.0,bas,bas,aucune,109.0,YembaTones,Non défini,-1,4
+262,ŋkā',Champ/plantatio ,Field/plantating,2,0.0,1.0,-1.0,bas,moyen,aucune,109.0,YembaTones,Non défini,-1,5
+263,lekaŋ,S'approprier/choisir/claie/magie,Adopt/choose/clay/magic,2,0.0,0.0,-1.0,bas,bas,aucune,110.0,YembaTones,Non défini,-1,5
+264,lekāŋ,Quinquelliba/faire frie,Quinqueliba/make proud,2,0.0,1.0,-1.0,bas,moyen,aucune,110.0,YembaTones,Non défini,-1,6
+265,akem,Morceau,Fragment,2,0.0,0.0,-1.0,bas,bas,aucune,111.0,YembaTones,Non défini,-1,4
+266,akém,Négociation/arrangement/reconciliation,Negotiation/arrangement/reconciliation,2,0.0,2.0,-1.0,bas,haut,aucune,111.0,YembaTones,Non défini,-1,5
+267,lekhʉ̄,S'allumer/s'enflammer,Ignite,2,0.0,1.0,-1.0,bas,moyen,aucune,112.0,YembaTones,Non défini,-1,6
+268,lekhʉ,Le fillet de chasse| nasse,Hunting net/Trap.,2,0.0,0.0,-1.0,bas,bas,aucune,112.0,YembaTones,Non défini,-1,5
+269,lekiá,Zone géographique,Geographical area,2,0.0,2.0,-1.0,bas,haut,aucune,113.0,YembaTones,Non défini,-1,6
+270,lekiā,Reclamer,Claim,2,0.0,1.0,-1.0,bas,moyen,aucune,113.0,YembaTones,Non défini,-1,6
+271,ŋkiŋ,Grenier,Loft,2,0.0,0.0,-1.0,bas,bas,aucune,114.0,YembaTones,Non défini,-1,4
+272,ŋkíŋ,Personne stérille,Sterile person,2,0.0,2.0,-1.0,bas,haut,aucune,114.0,YembaTones,Non défini,-1,5
+273,leko,Accuser sans preuve ,Accused (without proof),2,0.0,0.0,-1.0,bas,bas,aucune,115.0,YembaTones,Non défini,-1,4
+274,lekō,Entrer/ arriver,Enter/arrive,2,0.0,1.0,-1.0,bas,moyen,aucune,115.0,YembaTones,Non défini,-1,5
+275,lekok,Egrainer/déclancher,To shell/To trigger,2,0.0,0.0,-1.0,bas,bas,aucune,116.0,YembaTones,Non défini,-1,5
+276,lekōk,Se faire dorloter,To be spoiled,2,0.0,1.0,-1.0,bas,moyen,aucune,116.0,YembaTones,Non défini,-1,6
+277,lekɔ,Se prendre de quelq'un,take somebody (especially employment is in the imperative),2,0.0,0.0,-1.0,bas,bas,aucune,117.0,YembaTones,Non défini,-1,4
+278,lekɔ̄,Eplucher /raser/sculpter,Peel/smash/sculpt,2,0.0,1.0,-1.0,bas,moyen,aucune,117.0,YembaTones,Non défini,-1,5
+279,akɔ́',Dysenterie,Dysentery,2,0.0,2.0,-1.0,bas,haut,aucune,118.0,YembaTones,Non défini,-1,5
+280,akɔ',Sorte de tabouret traditionnel en bois à 3 pieds,kind of traditional wooden stool with three legs,2,0.0,0.0,-1.0,bas,bas,aucune,118.0,YembaTones,Non défini,-1,4
+281,akɔ̄',Echelle,Ladder,2,0.0,1.0,-1.0,bas,moyen,aucune,118.0,YembaTones,Non défini,-1,5
+282,akup,Peau/écorce/epluchures,Skin/bark/splinters,2,0.0,0.0,-1.0,bas,bas,aucune,119.0,YembaTones,Non défini,-1,4
+283,akūp,Bambou de chine planté dans la cours à la veille des funerailles,china bamboo planted in the courtyard on the eve of funeral,2,0.0,1.0,-1.0,bas,moyen,aucune,119.0,YembaTones,Non défini,-1,5
+284,lekʉp,Creuser avec force,Dig forcefully,2,0.0,0.0,-1.0,bas,bas,aucune,120.0,YembaTones,Non défini,-1,5
+285,lekʉ̄p,Décortiquer,To shell/To peel,2,0.0,1.0,-1.0,bas,moyen,aucune,120.0,YembaTones,Non défini,-1,6
+286,lekwɛ,Morteler/clouer,Lethal/Nail,2,0.0,0.0,-1.0,bas,bas,aucune,121.0,YembaTones,Non défini,-1,5
+287,lekwɛ̄, épaule,Shoulder,2,0.0,1.0,-1.0,bas,moyen,aucune,121.0,YembaTones,Non défini,-1,6
+288,lekwɛt,Bagarre/lutte,Fighting,2,0.0,0.0,-1.0,bas,bas,aucune,122.0,YembaTones,Non défini,-1,6
+289,lekwɛ̄t,Colline/montagne,Hill/mountain,2,0.0,1.0,-1.0,bas,moyen,aucune,122.0,YembaTones,Non défini,-1,7
+291,lekyɛt,Collier special pour mère des jumeaux/Éclore,Special necklace for mother of twins/Hatch,2,0.0,0.0,-1.0,bas,bas,aucune,123.0,YembaTones,Non défini,-1,6
+292,lekyɛ̄t,Sauter/filtrer/envahir,Skip/filter/invade,2,0.0,1.0,-1.0,bas,moyen,aucune,123.0,YembaTones,Non défini,-1,7
+293,ŋkyɛ̄t,Sorte de plante (tricalysia),A type of plant (tricalysia),2,0.0,1.0,-1.0,bas,moyen,aucune,124.0,YembaTones,Non défini,-1,6
+294,ŋkyɛt,Sorte de natte de paravant/Sautiller trier,A sort of front mat,2,0.0,0.0,-1.0,bas,bas,aucune,124.0,YembaTones,Non défini,-1,5
+295,lela,Pleurer,To cry,2,0.0,0.0,-1.0,bas,bas,aucune,125.0,YembaTones,Non défini,-1,4
+296,lelā,Faire cuire,Cooking,2,0.0,1.0,-1.0,bas,moyen,aucune,125.0,YembaTones,Non défini,-1,5
+297,lelém,énorme tamtam qu'on trouve à la chefferie,Huge drum found at the chief's residence,2,0.0,2.0,-1.0,bas,haut,aucune,126.0,YembaTones,Non défini,-1,6
+298,lelem,Dégager une mauvaise odeur,Giving off a bad smell,2,0.0,0.0,-1.0,bas,bas,aucune,126.0,YembaTones,Non défini,-1,5
+299,lelo,Faire chaud/être chaud,To make hot/to be hot,2,0.0,0.0,-1.0,bas,bas,aucune,127.0,YembaTones,Non défini,-1,4
+300,lelō,Mordre/être plein/être tranchant,Bite/be full/be sharp,2,0.0,1.0,-1.0,bas,moyen,aucune,127.0,YembaTones,Non défini,-1,5
+301,lélo,Variété d'épice,Variety of spice,2,2.0,0.0,-1.0,haut,bas,aucune,127.0,YembaTones,Non défini,-1,5
+302,lelɔk ,"S'approprier /s'emporter/ confisquer/ avoir des rapports sexuels, pour un homme","To take/To  confiscate/to have sexual intercourse, for a man",2,0.0,0.0,-1.0,bas,bas,aucune,128.0,YembaTones,Non défini,-1,6
+303,lelɔ̄k,Sommeil,Sleep,2,0.0,1.0,-1.0,bas,moyen,aucune,128.0,YembaTones,Non défini,-1,6
+304,alɔ',́Endicape physique,Physically disabled,2,0.0,0.0,-1.0,bas,bas,aucune,129.0,YembaTones,Non défini,-1,4
+305,alɔ̄',Défaut/Nervosité/fâcherie,Fault/Nervousness/Anger,2,0.0,1.0,-1.0,bas,moyen,aucune,129.0,YembaTones,Non défini,-1,5
+306,lelu,S'enfler/être excité,Swelling/Being excited,2,0.0,0.0,-1.0,bas,bas,aucune,130.0,YembaTones,Non défini,-1,4
+307,lelū,Pleuvoir,To rain,2,0.0,1.0,-1.0,bas,moyen,aucune,130.0,YembaTones,Non défini,-1,5
+308,lelu' ,"Fleurir(bananier, palmier, cocotier)",palm,2,0.0,0.0,-1.0,bas,bas,aucune,131.0,YembaTones,Non défini,-1,6
+309,lelū',Cuillière /Fouiller /creuser,Spoon /Stir /crease,2,0.0,1.0,-1.0,bas,moyen,aucune,131.0,YembaTones,Non défini,-1,6
+310,alúŋ,Association,Association,2,0.0,2.0,-1.0,bas,haut,aucune,132.0,YembaTones,Non défini,-1,5
+311,alūŋ,Variété d'igname,Yam variety,2,0.0,1.0,-1.0,bas,moyen,aucune,132.0,YembaTones,Non défini,-1,5
+312,lelúŋ,Instrument de musique,Musical instrument,2,0.0,2.0,-1.0,bas,haut,aucune,133.0,YembaTones,Non défini,-1,6
+313,lelūŋ,Faire chaud/être chaud,Mourn,2,0.0,1.0,-1.0,bas,moyen,aucune,133.0,YembaTones,Non défini,-1,6
+314,lemak,Terminer,To finish,2,0.0,0.0,-1.0,bas,bas,aucune,134.0,YembaTones,Non défini,-1,5
+315,lemāk,Broder/marquer,Embroidery/marking,2,0.0,1.0,-1.0,bas,moyen,aucune,134.0,YembaTones,Non défini,-1,6
+316,lepap,Aile,Wing,2,0.0,0.0,-1.0,bas,bas,aucune,135.0,YembaTones,Non défini,-1,5
+317,lepāp,Chauffer,To heat,2,0.0,1.0,-1.0,bas,moyen,aucune,135.0,YembaTones,Non défini,-1,6
+318,lepé,Loi,Law,2,0.0,2.0,-1.0,bas,haut,aucune,136.0,YembaTones,Non défini,-1,5
+319,lepe,Monter/grimper,Climbing,2,0.0,0.0,-1.0,bas,bas,aucune,136.0,YembaTones,Non défini,-1,4
+320,lepē,Sein mamelle/cauris,Udder/Breast,2,0.0,1.0,-1.0,bas,moyen,aucune,136.0,YembaTones,Non défini,-1,5
+321,apiŋ,Réponse,Answer,2,0.0,0.0,-1.0,bas,bas,aucune,137.0,YembaTones,Non défini,-1,4
+322,apíŋ,Paille/Chaume,Straw/ Thatch,2,0.0,2.0,-1.0,bas,haut,aucune,137.0,YembaTones,Non défini,-1,5
+323,atá,Noix,Nuts,2,0.0,2.0,-1.0,bas,haut,aucune,138.0,YembaTones,Non défini,-1,4
+324,atā,Précipice/piège/fosse ,Precipice/Trap/Pit,2,0.0,1.0,-1.0,bas,moyen,aucune,138.0,YembaTones,Non défini,-1,4
+325,atwɛ́t,Variété de champignon comestible,Variety of edible fungus,2,0.0,2.0,-1.0,bas,haut,aucune,139.0,YembaTones,Non défini,-1,6
+326,atwɛt,Propreté,Cleanliness,2,0.0,0.0,-1.0,bas,bas,aucune,139.0,YembaTones,Non défini,-1,5
+327,ńtsi ,Découper,To cut out,2,2.0,0.0,-1.0,haut,bas,aucune,140.0,YembaTones,Non défini,-1,6
+329,ńtswɛt,être maladroit,Be clumsy,2,2.0,0.0,-1.0,haut,bas,aucune,141.0,YembaTones,Non défini,-1,7
+330,ńtswɛ́t,Oindre/embaumer/avoir la vie sauve,anoint/To embalm/To have your life saved,2,2.0,2.0,-1.0,haut,haut,aucune,141.0,YembaTones,Non défini,-1,8
+331,mvhō,Chèvre,Goat,2,0.0,1.0,-1.0,bas,moyen,aucune,142.0,YembaTones,Non défini,-1,5
+332,ḿvhó,être cuit à point,Be cooked to perfection,2,2.0,2.0,-1.0,haut,haut,aucune,142.0,YembaTones,Non défini,-1,6
+333,ńzá,Abonder,Abound,2,2.0,2.0,-1.0,haut,haut,aucune,143.0,YembaTones,Non défini,-1,5
+334,nza,Hache,Axe,2,0.0,0.0,-1.0,bas,bas,aucune,143.0,YembaTones,Non défini,-1,3
+335,ńza',Vanner,To winnow,2,2.0,0.0,-1.0,haut,bas,aucune,144.0,YembaTones,Non défini,-1,5
+336,ńzá',Couper,To cut,2,2.0,2.0,-1.0,haut,haut,aucune,144.0,YembaTones,Non défini,-1,6
+337,nzém,Nuit/obscurité,Nigh/Darkness,2,0.0,2.0,-1.0,bas,haut,aucune,145.0,YembaTones,Non défini,-1,5
+338,nzem,Derrière,Behind,2,0.0,0.0,-1.0,bas,bas,aucune,145.0,YembaTones,Non défini,-1,4
+339,lezen,Hernie,Hernia,2,0.0,0.0,-1.0,bas,bas,aucune,146.0,YembaTones,Non défini,-1,5
+340,lezēn,Danser,To dance,2,0.0,1.0,-1.0,bas,moyen,aucune,146.0,YembaTones,Non défini,-1,6
+341,nzeŋ,Testicule,Testicles,2,0.0,0.0,-1.0,bas,bas,aucune,147.0,YembaTones,Non défini,-1,4
+342,nzéŋ,Rive,Bank,2,0.0,2.0,-1.0,bas,haut,aucune,147.0,YembaTones,Non défini,-1,5
+343,nzɔ̄ŋ,Crayon à bille/crayon ordinaire/épine,Ballpoint pen,2,0.0,1.0,-1.0,bas,moyen,aucune,148.0,YembaTones,Non défini,-1,5
+344,nzɔŋ,"Malfaiteur,Embuscade,Terroriste",Ambush,2,0.0,0.0,-1.0,bas,bas,aucune,148.0,YembaTones,Non défini,-1,4
+3,Míá ntshi,La rivière,A river,2,,,,,,,,YembaEGRA,La nature,1,11
+5,Meŋwɛ́’tsāŋ,Le chat,A cat,1,,,,,,,,YembaEGRA,La nature,1,12
+6,Nzenzhɛ,la mouche,A fly,1,,,,,,,,YembaEGRA,La nature,1,7
+7,Nu,Le soleil,The sun,1,,,,,,,,YembaEGRA,La nature,1,2
+8,Ŋgāp,La poule,The hen,1,,,,,,,,YembaEGRA,La nature,1,5
+9,Ŋkā’,La plantation,The plantation,1,,,,,,,,YembaEGRA,"Le village, La ville",2,5
+10,Aphíɛ ntsō,Le semis,Sowing,2,,,,,,,,YembaEGRA,"Le village, La ville",2,12
+11,Mɔ nzhɛ,La piste,Track,2,,,,,,,,YembaEGRA,"Le village, La ville",2,7
+12,Lefa’-Ntsō,La récolte,The harvest,1,,,,,,,,YembaEGRA,"Le village, La ville",2,11
+13,Nzhɛ nchʉ-Nchʉ,Le goudron,Tar,2,,,,,,,,YembaEGRA,"Le village, La ville",2,14
+14,Ŋgya meŋwa’ne,La librairie,The book store,2,,,,,,,,YembaEGRA,"Le village, La ville",2,13
+15,Mba ŋgɔpna apaka alā’,La préfecture,Prefecture,4,,,,,,,,YembaEGRA,"Le village, La ville",2,22
+16,Ŋgya ntshi lepā,La bureautique,An office,3,,,,,,,,YembaEGRA,"Le village, La ville",2,16
+17,Menu ŋgɔpna,Les services administratifs,Administrative services,2,,,,,,,,YembaEGRA,"Le village, La ville",2,11
+18,Ŋgya asikúu,La salle de classe,The classroom,2,,,,,,,,YembaEGRA,L'école,3,12
+19,Akɛtte atii,Le cahier,A notebook,2,,,,,,,,YembaEGRA,L'école,3,11
+20,Nzi’nɛ,L’enseignant,The teacher,1,,,,,,,,YembaEGRA,L'école,3,6
+21,Sɛ́h alaŋa,Le tableau noir,The blackboard,2,,,,,,,,YembaEGRA,L'école,3,10
+22,Mbuɔ́,La craie,The chalk,1,,,,,,,,YembaEGRA,L'école,3,5
+23,Akia,La règle graduée,A graduated ruler,1,,,,,,,,YembaEGRA,L'école,3,4
+24,Aŋwa’ne,Le livre,The book,1,,,,,,,,YembaEGRA,L'école,3,7
+25,Atetá azwiite,La cours de récréation,The playground,2,,,,,,,,YembaEGRA,L'école,3,14
+26,Aŋŋɛtte hániaŋ,La mécanique,The mecanic,2,,,,,,,,YembaEGRA,Les métiers,4,15
+27,Ŋkɔ’ɔ́ lɔ́kta,La médecine,Medicine,2,,,,,,,,YembaEGRA,Les métiers,4,13
+28,Ajʉ’ɛ́ ŋgɔ̄ŋ,L’agriculture,Agriculture,2,,,,,,,,YembaEGRA,Les métiers,4,12
+29,Ashuŋɔ,La conduite,The driving,1,,,,,,,,YembaEGRA,Les métiers,4,6
+30,Afa’a Téla,La couture,Sewing,2,,,,,,,,YembaEGRA,Les métiers,4,11
+31,Lekɔ metsō,L’artisanat,Craftsmanship,2,,,,,,,,YembaEGRA,Les métiers,4,11
+32,Ŋkɔɔ́ athū,La coiffure,The hairstyle,2,,,,,,,,YembaEGRA,Les métiers,4,11
+33,Aneŋɛ mena,L'élevage,Livestock,2,,,,,,,,YembaEGRA,Les métiers,4,10
+34,Mba Letshíɛ́ metúa,La gare routière,The bus station,3,,,,,,,,YembaEGRA,Les voyages,5,20
+35,Ŋgya leziŋ,Le bus,A bus,2,,,,,,,,YembaEGRA,Les voyages,5,10
+36,Mba letshiɛ́ metúa lephū,L'aéroport,The airport,4,,,,,,,,YembaEGRA,Les voyages,5,26
+37,Metúa Ntshi,Le bateau,A boat,2,,,,,,,,YembaEGRA,Les voyages,5,12
+38,Mba letshiɛ́ metúa ntshi,Le port,A port,4,,,,,,,,YembaEGRA,Les voyages,5,25
+39,Kwáŋ mé ntǝ̄,La moto,A motorcycle,3,,,,,,,,YembaEGRA,Les voyages,5,14
+40,Metúa,La voiture,A car,1,,,,,,,,YembaEGRA,Les voyages,5,6
+41,Metúa lephū,L’avion,The plane,2,,,,,,,,YembaEGRA,Les voyages,5,13
+42,Mbaŋa afho,Le comprimé,One tablet,2,,,,,,,,YembaEGRA,La santé,6,10
+43,Leswiá’ Lɔ́kta,Une seringue,A needle,2,,,,,,,,YembaEGRA,La santé,6,15
+44,Ayɛt-eféŋ,Un sparadrap,A plaster,1,,,,,,,,YembaEGRA,La santé,6,10
+45,Mɔ lɔ́kta,L’infirmier,The nurse,2,,,,,,,,YembaEGRA,La santé,6,9
+46,Míá Lɔ́kta,Un médecin,Doctor,2,,,,,,,,YembaEGRA,La santé,6,12
+47,Akɛttɛ afho,L'ordonnance,The order,2,,,,,,,,YembaEGRA,La santé,6,11
+48,Kamɛlɛ,La vaccination,The vaccination,1,,,,,,,,YembaEGRA,La santé,6,6
+49,Mbalɔŋ,Un ballon,A ball,1,,,,,,,,YembaEGRA,Sports et Loisirs,7,6
+50,Leká,Un sifflet,A whistle,1,,,,,,,,YembaEGRA,Sports et Loisirs,7,5
+51,Ntǝm mbalɔŋ,Un joueur,A player,2,,,,,,,,YembaEGRA,Sports et Loisirs,7,11
+52,Ntɔŋ lǝká,L’arbitre,The referee,2,,,,,,,,YembaEGRA,Sports et Loisirs,7,10
+53,Mbalɔŋ mbū,Le handball,Handball,2,,,,,,,,YembaEGRA,Sports et Loisirs,7,11
+54,Elaŋ mbalɔŋ,Une paire de godasse,A pair of shoes,2,,,,,,,,YembaEGRA,Sports et Loisirs,7,11
+55,Atetá aka’te mbalɔŋ,Un stade,A stadium,3,,,,,,,,YembaEGRA,Sports et Loisirs,7,20
+56,Nzhɛ lekʉʉ,La piste de course,The race track,2,,,,,,,,YembaEGRA,Sports et Loisirs,7,10
+57,Atsá’,La Terre,Earth,1,,,,,,,,YembaEGRA,Dans l'espace,8,6
+58,Menēk saŋ,Les étoiles,The stars,2,,,,,,,,YembaEGRA,Dans l'espace,8,10
+59,Saŋ,La lune,The moon,1,,,,,,,,YembaEGRA,Dans l'espace,8,3
+60,Ŋgɔŋ atsetsá’,La planète,The planet,2,,,,,,,,YembaEGRA,Dans l'espace,8,14

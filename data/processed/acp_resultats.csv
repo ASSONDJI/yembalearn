@@ -1,0 +1,335 @@
+Yemba,French,English,cluster,lecon,ton1,ton2,nb_syllabes,longueur_mot,ton1_num,ton2_num,groupe_cah,PC1,PC2
+Apa,Le sac,Bag,7,Mots à ton bas-bas (longs),bas,bas,2,3,0,0,8,-2.225211553574798,-0.3105815707320381
+Apā,Le taro,Taro,1,Mots à ton médian (bas-moyen),bas,moyen,2,4,0,1,4,-0.9622746475713013,-0.31016041967611163
+Apá,Le battant de la porte,Door leaf,1,Mots à ton médian (bas-moyen),bas,haut,2,4,0,2,6,-0.2163167083031345,-0.5308725671717157
+Api,La pourriture,Decay,7,Mots à ton bas-bas (longs),bas,bas,2,3,0,0,8,-2.225211553574798,-0.3105815707320381
+Apī,Le totem,The totem,1,Mots à ton médian (bas-moyen),bas,moyen,2,4,0,1,4,-0.9622746475713013,-0.31016041967611163
+Atswɛt,le champs,The fields,6,Mots à ton bas-bas (courts),bas,bas,2,6,0,0,7,-0.6742746533688084,0.35281832492255333
+Atswɛ́t,le glumeau du taro,Lumps,0,Mots tonals mixtes (bas-haut),bas,haut,2,7,0,2,6,1.3346201919028555,0.1325273284828759
+Afu',La chance,Luck,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+Afū',Une vallée,A valley,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+Afho,Le remède,The cure,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+afhō,Le groupement Bafou,The Bafou group,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+Aka,Réunion secrete,Secret meeting,7,Mots à ton bas-bas (longs),bas,bas,2,3,0,0,8,-2.225211553574798,-0.3105815707320381
+Aká,Arbreà feuille ponceuse,Sander leaf tree,1,Mots à ton médian (bas-moyen),bas,haut,2,4,0,2,6,-0.2163167083031345,-0.5308725671717157
+Atu',Retard de croissance,Growth retardation,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+Atú',Une bosse sur le dos,A bump on the back,0,Mots tonals mixtes (bas-haut),bas,haut,2,5,0,2,6,0.3006622584321955,-0.309739268620185
+Atū',La boite,The box,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+Mbap,La viande,Meat,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+Ḿbáp,Ramolir au feu,Soften over fire,3,Mots à ton haut-haut,haut,haut,2,6,2,2,2,2.0682903694576744,-0.3109794309402758
+Mbūŋ,Le pauvre,The poor,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+Ḿbúŋ,être pauvre,To be poor,3,Mots à ton haut-haut,haut,haut,2,6,2,2,2,2.0682903694576744,-0.3109794309402758
+Mbɛt,Le pancréa,The pancreas,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+Ḿbɛ́t,Traiter une maladie,Treat an illness,3,Mots à ton haut-haut,haut,haut,2,6,2,2,2,2.0682903694576744,-0.3109794309402758
+Ḿbɛ̄t,Porter sur le dos,Carry on the back,4,Mots à ton haut-moyen,haut,moyen,2,6,2,1,1,1.3223324301895074,-0.09026728344467189
+Ḿbɔ́k,Avoir peur,Be afraid,3,Mots à ton haut-haut,haut,haut,2,6,2,2,2,2.0682903694576744,-0.3109794309402758
+Ḿbɔ̄k ,Oindre avec exagération,Anoint with exaggeration,4,Mots à ton haut-moyen,haut,moyen,2,7,2,1,2,1.8393113969248376,0.1308660151068586
+Mbhʉ̄,Le chien,The dog,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+Ḿbhʉ́,Annoncer,Announce,3,Mots à ton haut-haut,haut,haut,2,6,2,2,2,2.0682903694576744,-0.3109794309402758
+Mbhi,Baton utilisé pour la semence,Stick used for seed,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+Ḿbhī,Semer,Sow,4,Mots à ton haut-moyen,haut,moyen,2,6,2,1,1,1.3223324301895074,-0.09026728344467189
+Ḿbhí,Dimunuer la chaleur de l'eau,Reduce the heat of the water,3,Mots à ton haut-haut,haut,haut,2,6,2,2,2,2.0682903694576744,-0.3109794309402758
+Mbeŋ,La pluie,The rain,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+Mbēŋ,Le trou des narines,The nostril hole,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+Ḿbēŋ,Lécher,Lick,4,Mots à ton haut-moyen,haut,moyen,2,6,2,1,1,1.3223324301895074,-0.09026728344467189
+Mbǝ,Le tronc,Trunk,7,Mots à ton bas-bas (longs),bas,bas,2,3,0,0,8,-2.225211553574798,-0.3105815707320381
+Ḿbǝ̄,Monter,Mount,4,Mots à ton haut-moyen,haut,moyen,2,5,2,1,1,0.8053534634541775,-0.31140058199620235
+Mbǝ̄,Les seins,Breasts,1,Mots à ton médian (bas-moyen),bas,moyen,2,4,0,1,4,-0.9622746475713013,-0.31016041967611163
+Mbi,les foies,Livers,7,Mots à ton bas-bas (longs),bas,bas,2,3,0,0,8,-2.225211553574798,-0.3105815707320381
+Ḿbī,Tailler à bout pointu,Cut to pointy tip,4,Mots à ton haut-moyen,haut,moyen,2,5,2,1,1,0.8053534634541775,-0.31140058199620235
+Ḿbí,Se perdre,To get lost,3,Mots à ton haut-haut,haut,haut,2,5,2,2,2,1.5513114027223442,-0.5321127294918063
+Mbí,L'ingredient principale d'un remède,The main ingredient of a remedy,1,Mots à ton médian (bas-moyen),bas,haut,2,4,0,2,6,-0.2163167083031345,-0.5308725671717157
+Mbīŋ,La forêt,The forest,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+Ḿbīŋ ,Révenir,To come back,4,Mots à ton haut-moyen,haut,moyen,2,7,2,1,2,1.8393113969248376,0.1308660151068586
+Mbaŋ,Le noyau,The core,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+Ḿbāŋ,Mûrir,Mature,4,Mots à ton haut-moyen,haut,moyen,2,6,2,1,1,1.3223324301895074,-0.09026728344467189
+̄Mbo,Les œufs,Eggs,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+Ḿbō,Rencontrer/être complet,Meet/be complete,4,Mots à ton haut-moyen,haut,moyen,2,5,2,1,1,0.8053534634541775,-0.31140058199620235
+Mbɛ,Sorte de maladie zonale,Kind of zonal disease,7,Mots à ton bas-bas (longs),bas,bas,2,3,0,0,8,-2.225211553574798,-0.3105815707320381
+Mbɛ̄,Les laves d'hannetton,Chafer larvae,1,Mots à ton médian (bas-moyen),bas,moyen,2,4,0,1,4,-0.9622746475713013,-0.31016041967611163
+Ḿbɛ́,Ramasser ou prendre,Pick up or take,3,Mots à ton haut-haut,haut,haut,2,5,2,2,2,1.5513114027223442,-0.5321127294918063
+Ndaŋ,L'impératif/fermeté,The imperative/firmness,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+Ndāŋ,la boite cylindrique,the cylindrical box,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+Ńdáŋ,Aller au positif,Go positive,3,Mots à ton haut-haut,haut,haut,2,6,2,2,2,2.0682903694576744,-0.3109794309402758
+Ndeŋ,Le bambou,Bamboo,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+Ńdēŋ,Vigner,Vine,4,Mots à ton haut-moyen,haut,moyen,2,6,2,1,1,1.3223324301895074,-0.09026728344467189
+Ńdéŋ,Aller sans destination,Going without a destination,3,Mots à ton haut-haut,haut,haut,2,6,2,2,2,2.0682903694576744,-0.3109794309402758
+Ndu,Le marigot,The backwater,7,Mots à ton bas-bas (longs),bas,bas,2,3,0,0,8,-2.225211553574798,-0.3105815707320381
+Ńdū,S'exciter/gonfler,Get excited/puff up,4,Mots à ton haut-moyen,haut,moyen,2,5,2,1,1,0.8053534634541775,-0.31140058199620235
+Ndʉɔ,Le sexe de la femme,The woman's sex,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+Ndʉɔ̄,Sorte de chauve-souris/le singulier  cʼest andʉ̄ɔ ,Kind of bat/the singular is andʉ̄ɔ,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+Ńdʉɔ́,Se heurter et être blesser par  un morceau d'arbre,Hitting and being injured by a piece of tree,3,Mots à ton haut-haut,haut,haut,2,6,2,2,2,2.0682903694576744,-0.3109794309402758
+Ndo,Le sommet,The top,7,Mots à ton bas-bas (longs),bas,bas,2,3,0,0,8,-2.225211553574798,-0.3105815707320381
+Ndō,Le mari,The husband,1,Mots à ton médian (bas-moyen),bas,moyen,2,4,0,1,4,-0.9622746475713013,-0.31016041967611163
+Ńdó,Croquer,Crunch,3,Mots à ton haut-haut,haut,haut,2,5,2,2,2,1.5513114027223442,-0.5321127294918063
+Ndɔ,La malédiction,The curse,7,Mots à ton bas-bas (longs),bas,bas,2,3,0,0,8,-2.225211553574798,-0.3105815707320381
+Ndɔ̄,La quemande,The begging,1,Mots à ton médian (bas-moyen),bas,moyen,2,4,0,1,4,-0.9622746475713013,-0.31016041967611163
+Ńdɔ́,Démander,Ask,3,Mots à ton haut-haut,haut,haut,2,5,2,2,2,1.5513114027223442,-0.5321127294918063
+Ndɛ,Les grellots,The bells,7,Mots à ton bas-bas (longs),bas,bas,2,3,0,0,8,-2.225211553574798,-0.3105815707320381
+Ńdɛ̄,Passer / faire avec lenteur,Pass / do slowly,4,Mots à ton haut-moyen,haut,moyen,2,5,2,1,1,0.8053534634541775,-0.31140058199620235
+Ńdɛ̄',Répondre de ses actes ,Answer for your actions,4,Mots à ton haut-moyen,haut,moyen,2,6,2,1,1,1.3223324301895074,-0.09026728344467189
+Ńdɛ́',ne(marque de negation absolue),Not,3,Mots à ton haut-haut,haut,haut,2,6,2,2,2,2.0682903694576744,-0.3109794309402758
+Ndɔ̄ŋ,La boite,The box,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+Ndɔ́ŋ,Le paresseux,Lazy,0,Mots tonals mixtes (bas-haut),bas,haut,2,5,0,2,6,0.3006622584321955,-0.309739268620185
+Ńdɔ́ŋ,être gluant,To be slimy,3,Mots à ton haut-haut,haut,haut,2,6,2,2,2,2.0682903694576744,-0.3109794309402758
+Ndʉ',Le tambour en forme de statuette,The statuette-shaped drum,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+Ńdʉ̄',Refuser,Refuse,4,Mots à ton haut-moyen,haut,moyen,2,6,2,1,1,1.3223324301895074,-0.09026728344467189
+Ndǝ,Le vampire,The vampire,7,Mots à ton bas-bas (longs),bas,bas,2,3,0,0,8,-2.225211553574798,-0.3105815707320381
+Ńdǝ̄,être sucré,To be sweet,4,Mots à ton haut-moyen,haut,moyen,2,5,2,1,1,0.8053534634541775,-0.31140058199620235
+Ńdǝ́,Raisonner,Reason,3,Mots à ton haut-haut,haut,haut,2,5,2,2,2,1.5513114027223442,-0.5321127294918063
+Ńda,Patience,Patience,4,Mots à ton haut-moyen,haut,bas,2,4,2,0,1,-0.45758344254931943,-0.31182173305212896
+Ńdā,Pleurer,Cry,4,Mots à ton haut-moyen,haut,moyen,2,5,2,1,1,0.8053534634541775,-0.31140058199620235
+Ńdá,Préparer,Cook,3,Mots à ton haut-haut,haut,haut,2,5,2,2,2,1.5513114027223442,-0.5321127294918063
+Nta,La branche d'arbre,The tree branch,7,Mots à ton bas-bas (longs),bas,bas,2,3,0,0,8,-2.225211553574798,-0.3105815707320381
+Ntā,La cuisse,Thigh,1,Mots à ton médian (bas-moyen),bas,moyen,2,4,0,1,4,-0.9622746475713013,-0.31016041967611163
+Ńtá,Déviner,Guess,3,Mots à ton haut-haut,haut,haut,2,5,2,2,2,1.5513114027223442,-0.5321127294918063
+Ńtā,Caller / rester definitivement,Call/stay definitely,4,Mots à ton haut-moyen,haut,moyen,2,5,2,1,1,0.8053534634541775,-0.31140058199620235
+Ntaŋ,La cambuse,Galley,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+Ńtāŋ,Résister,Resist,4,Mots à ton haut-moyen,haut,moyen,2,6,2,1,1,1.3223324301895074,-0.09026728344467189
+Ńtáŋ,Marchander/négocier le pris,Haggle/negotiate the price,3,Mots à ton haut-haut,haut,haut,2,6,2,2,2,2.0682903694576744,-0.3109794309402758
+Ńtɔ́,Soutenir avec un tuteur,Defend with a tutor,3,Mots à ton haut-haut,haut,haut,2,5,2,2,2,1.5513114027223442,-0.5321127294918063
+Ntɔ̄,Une des trois pierre du foyer,One of the three hearth stones,1,Mots à ton médian (bas-moyen),bas,moyen,2,4,0,1,4,-0.9622746475713013,-0.31016041967611163
+Ńtɔ̄,Bruler,Burn,4,Mots à ton haut-moyen,haut,moyen,2,5,2,1,1,0.8053534634541775,-0.31140058199620235
+Ntɔɔ,Le brûleur,The burner,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+Ntɔŋ,Le bourgeon/cordon ombilical,The bud/Umbilical cord,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+Ntɔ̄ŋ,Le cou,The neck,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+Ńtɔ́ŋ,Lire / encore appeler,Read / call again,3,Mots à ton haut-haut,haut,haut,2,6,2,2,2,2.0682903694576744,-0.3109794309402758
+Ntā',Le porte monnaie,wallet,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+Ńtā',Fouiller,Dig,4,Mots à ton haut-moyen,haut,moyen,2,6,2,1,1,1.3223324301895074,-0.09026728344467189
+Ńtá',Déborder quelqu'un en route,Pass someone on the road,3,Mots à ton haut-haut,haut,haut,2,6,2,2,2,2.0682903694576744,-0.3109794309402758
+Ntǝ̄,Le coeur,The heart,1,Mots à ton médian (bas-moyen),bas,moyen,2,4,0,1,4,-0.9622746475713013,-0.31016041967611163
+Ńtǝ̄,Avoir la force / encore dure,Have the strength / still hard,4,Mots à ton haut-moyen,haut,moyen,2,5,2,1,1,0.8053534634541775,-0.31140058199620235
+Ntɛ̄,Morceau de baton pour fouetter,Piece of stick for whipping,1,Mots à ton médian (bas-moyen),bas,moyen,2,4,0,1,4,-0.9622746475713013,-0.31016041967611163
+Ńtɛ̄,Traiter / guerir quelqu'un,Treat/heal someone,4,Mots à ton haut-moyen,haut,moyen,2,5,2,1,1,0.8053534634541775,-0.31140058199620235
+Ntɛ́ɛ́,Barrière invisible contre les sorcier,Invisible barrier against sorcerers,0,Mots tonals mixtes (bas-haut),bas,haut,2,6,0,2,6,0.8176412251675256,-0.0886059700686546
+Ńtɔ́k,Passer à un endroit,Skip to a location,3,Mots à ton haut-haut,haut,haut,2,6,2,2,2,2.0682903694576744,-0.3109794309402758
+Ncuŋ,Purger quelqu'un,Purge someone,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+Ńcúŋ,Attacher en noeud,Tie in a knot,3,Mots à ton haut-haut,haut,haut,2,6,2,2,2,2.0682903694576744,-0.3109794309402758
+Ncu,La guerre,The war,7,Mots à ton bas-bas (longs),bas,bas,2,3,0,0,8,-2.225211553574798,-0.3105815707320381
+Ncū,L'entrée du marché,Market entrance,1,Mots à ton médian (bas-moyen),bas,moyen,2,4,0,1,4,-0.9622746475713013,-0.31016041967611163
+Ńcú,Déscendre une colline,Go down a hill,3,Mots à ton haut-haut,haut,haut,2,5,2,2,2,1.5513114027223442,-0.5321127294918063
+Ncɔ',La Peure /le perreux,Fear,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+Ńcɔ̄',Tremper dans la sauce / le fait d'avoir peur,Dip in sauce/Be afraid,4,Mots à ton haut-moyen,haut,moyen,2,6,2,1,1,1.3223324301895074,-0.09026728344467189
+Ńcɔ̄k,Se gater,Go bad,4,Mots à ton haut-moyen,haut,moyen,2,6,2,1,1,1.3223324301895074,-0.09026728344467189
+Ńcɔ́k,Gronder,Scold,3,Mots à ton haut-haut,haut,haut,2,6,2,2,2,2.0682903694576744,-0.3109794309402758
+Ncɔ̄k,Les grondements,The rumblings,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+Ntsɔ',Les cheveux,The hair,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+Ńtsɔ́' ,Ouvrir,Open,3,Mots à ton haut-haut,haut,haut,2,8,2,2,2,3.1022483029283343,0.13128716616278516
+Ńtsók,Piquer,Poke,3,Mots à ton haut-haut,haut,haut,2,7,2,2,2,2.5852693361930044,-0.08984613238874531
+Ńtsōk,Cracher,Spit,4,Mots à ton haut-moyen,haut,moyen,2,7,2,1,2,1.8393113969248376,0.1308660151068586
+Ntswhi,L'homonyme,The namesake,6,Mots à ton bas-bas (courts),bas,bas,2,6,0,0,7,-0.6742746533688084,0.35281832492255333
+Ńtswhí,Grandir,To grow,3,Mots à ton haut-haut,haut,haut,2,8,2,2,2,3.1022483029283343,0.13128716616278516
+Ńtswhī,Donner un nom,Give a name,4,Mots à ton haut-moyen,haut,moyen,2,8,2,1,2,2.3562903636601673,0.3519993136583891
+Ntshi,L'eau,Water,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+Ńtshí,S'arreter,To halt,3,Mots à ton haut-haut,haut,haut,2,7,2,2,2,2.5852693361930044,-0.08984613238874531
+Ntshí,La taille / la distance,Size/distance,0,Mots tonals mixtes (bas-haut),bas,haut,2,6,0,2,6,0.8176412251675256,-0.0886059700686546
+Ntshɛ,Le beau père,Step-father,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+Ntshɛ́,L'orphelinage,The orphanage,0,Mots tonals mixtes (bas-haut),bas,haut,2,6,0,2,6,0.8176412251675256,-0.0886059700686546
+Ńtshɛ̄,Semer en repiquant,Transplanting seeds,4,Mots à ton haut-moyen,haut,moyen,2,7,2,1,2,1.8393113969248376,0.1308660151068586
+Ntsɔ́ŋ,Le bandit,The bandit,0,Mots tonals mixtes (bas-haut),bas,haut,2,6,0,2,6,0.8176412251675256,-0.0886059700686546
+Ńtsɔ́ŋ,Faire l'amour à une femme,Making love to a woman,3,Mots à ton haut-haut,haut,haut,2,7,2,2,2,2.5852693361930044,-0.08984613238874531
+Ntswīŋ,Le bois,Wood,0,Mots tonals mixtes (bas-haut),bas,moyen,2,7,0,1,5,0.5886622526346885,0.3532394759784799
+Ńtswīŋ,Maudire / le fait de porter un accoutrement pour une  danse précise,Curse/To the holding of dance,4,Mots à ton haut-moyen,haut,moyen,2,8,2,1,2,2.3562903636601673,0.3519993136583891
+Ntsap,Un tour,A round,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+Ńtsáp,Rester sans accoucher ou douter de,Unable to procreate,3,Mots à ton haut-haut,haut,haut,2,7,2,2,2,2.5852693361930044,-0.08984613238874531
+Ńtsāp,Douter de,Doubt,4,Mots à ton haut-moyen,haut,moyen,2,7,2,1,2,1.8393113969248376,0.1308660151068586
+Ntsem,La confidentialité,Confidentiality,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+Ńtsēm,Melanger,Mix,4,Mots à ton haut-moyen,haut,moyen,2,7,2,1,2,1.8393113969248376,0.1308660151068586
+Ntsɔp,La dizaine,The dozen,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+Ńtsɔ̄p,Féticher un cadavre,Fetishize a corpse,4,Mots à ton haut-moyen,haut,moyen,2,7,2,1,2,1.8393113969248376,0.1308660151068586
+Ńtēm,Cogner avec le marteau,Hitting with the hammer,4,Mots à ton haut-moyen,haut,moyen,2,6,2,1,1,1.3223324301895074,-0.09026728344467189
+Ńtém,Cogner avec un angin,Hitting with an angina,3,Mots à ton haut-haut,haut,haut,2,6,2,2,2,2.0682903694576744,-0.3109794309402758
+Nzɔŋ,Le téroriste,The terrorist,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+Nzɔ̄ŋ,Le bic ou le  ou le morceau d'arbre pointu,The pen or the pointed piece of tree,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+Ńzɔ́ŋ,Rater une cible,Miss a target,3,Mots à ton haut-haut,haut,haut,2,6,2,2,2,2.0682903694576744,-0.3109794309402758
+Ńzɔ̄ŋ,Discuter une portion,Discuss a portion,4,Mots à ton haut-moyen,haut,moyen,2,6,2,1,1,1.3223324301895074,-0.09026728344467189
+Nzáŋ,Le balafon,The balafon,0,Mots tonals mixtes (bas-haut),bas,haut,2,5,0,2,6,0.3006622584321955,-0.309739268620185
+Ńzāŋ,Dimunuer les feuilles sur un epi de Maïs,Reduce the leaves on an ear of corn,4,Mots à ton haut-moyen,haut,moyen,2,6,2,1,1,1.3223324301895074,-0.09026728344467189
+Nzeŋ,Le penis /les noyaux du pénis,The penis/the nuclei of the penis,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+Nzēŋ,Les Noms,The names,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+Ńzēŋ,Tourner pour rendre solide,Turn to make solid,4,Mots à ton haut-moyen,haut,moyen,2,6,2,1,1,1.3223324301895074,-0.09026728344467189
+Ńzéŋ,Danser,To dance,3,Mots à ton haut-haut,haut,haut,2,6,2,2,2,2.0682903694576744,-0.3109794309402758
+Sésá,Les ciseaux,Scissors,3,Mots à ton haut-haut,haut,haut,2,6,2,2,2,2.0682903694576744,-0.3109794309402758
+Sésā,Insecte coupeuse,Cutting insect,4,Mots à ton haut-moyen,haut,moyen,2,6,2,1,1,1.3223324301895074,-0.09026728344467189
+Ésā',Arracher,Snatch,4,Mots à ton haut-moyen,haut,moyen,2,6,2,1,1,1.3223324301895074,-0.09026728344467189
+Ésá',Germer,Germinate,3,Mots à ton haut-haut,haut,haut,2,6,2,2,2,2.0682903694576744,-0.3109794309402758
+Lekwɛt,Lutte,Fight,6,Mots à ton bas-bas (courts),bas,bas,2,6,0,0,7,-0.6742746533688084,0.35281832492255333
+Lekwɛ̄t,Montagne,Mountain,0,Mots tonals mixtes (bas-haut),bas,moyen,2,7,0,1,5,0.5886622526346885,0.3532394759784799
+Lelūŋ,Porter le deuil,Mourn,0,Mots tonals mixtes (bas-haut),bas,moyen,2,6,0,1,5,0.07168328589935855,0.13210617742694933
+Lelúŋ,Radio,Radio,0,Mots tonals mixtes (bas-haut),bas,haut,2,6,0,2,6,0.8176412251675256,-0.0886059700686546
+Lepé,Loi,Law,0,Mots tonals mixtes (bas-haut),bas,haut,2,5,0,2,6,0.3006622584321955,-0.309739268620185
+Lepe ,Monter,Mount,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+Lepē,Sein,Breast,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+Lepfū' ,Découper,Cut up,0,Mots tonals mixtes (bas-haut),bas,moyen,2,8,0,1,5,1.1056412193700185,0.5743727745300102
+Lepfu',Mortier,Mortar,6,Mots à ton bas-bas (courts),bas,bas,2,6,0,0,7,-0.6742746533688084,0.35281832492255333
+Lesɔŋ ,Dent,Tooth,6,Mots à ton bas-bas (courts),bas,bas,2,6,0,0,7,-0.6742746533688084,0.35281832492255333
+Lesɔ̄ŋ ,Goutière,Gutter,0,Mots tonals mixtes (bas-haut),bas,moyen,2,7,0,1,5,0.5886622526346885,0.3532394759784799
+Leta ,Caler,Stall,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+Letā ,Déviner,Guess,0,Mots tonals mixtes (bas-haut),bas,moyen,2,6,0,1,5,0.07168328589935855,0.13210617742694933
+Letá ,Piège,Trap,0,Mots tonals mixtes (bas-haut),bas,haut,2,6,0,2,6,0.8176412251675256,-0.0886059700686546
+Letɔ̄ŋ  ,Lire,To read,0,Mots tonals mixtes (bas-haut),bas,moyen,2,8,0,1,5,1.1056412193700185,0.5743727745300102
+Letɔŋ ,Nombril,Navel,6,Mots à ton bas-bas (courts),bas,bas,2,6,0,0,7,-0.6742746533688084,0.35281832492255333
+Letɔ́ŋ ,Plume,Feather,0,Mots tonals mixtes (bas-haut),bas,haut,2,7,0,2,6,1.3346201919028555,0.1325273284828759
+Lewhʉ̄ ,Deuil,Grief,0,Mots tonals mixtes (bas-haut),bas,moyen,2,7,0,1,5,0.5886622526346885,0.3532394759784799
+Lewhʉ ,Tomber ,To fall,6,Mots à ton bas-bas (courts),bas,bas,2,6,0,0,7,-0.6742746533688084,0.35281832492255333
+Ḿbāʼ ,Basculer,To fall over,4,Mots à ton haut-moyen,haut,moyen,2,7,2,1,2,1.8393113969248376,0.1308660151068586
+Mbāʼ ,Brousse,Bush,0,Mots tonals mixtes (bas-haut),bas,moyen,2,6,0,1,5,0.07168328589935855,0.13210617742694933
+Ḿbáʼ ,Tisser,Weave,3,Mots à ton haut-haut,haut,haut,2,7,2,2,2,2.5852693361930044,-0.08984613238874531
+Mefɔ̄ ,Graisse,Fat,0,Mots tonals mixtes (bas-haut),bas,moyen,2,6,0,1,5,0.07168328589935855,0.13210617742694933
+Mefɔ ,Les chefs,Chiefs,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+Meláŋ ,Les chaussures ,Shoes,0,Mots tonals mixtes (bas-haut),bas,haut,2,7,0,2,6,1.3346201919028555,0.1325273284828759
+Melaŋ ,Potion fait à base dʼune herbe,special paste for some traditional rites,6,Mots à ton bas-bas (courts),bas,bas,2,6,0,0,7,-0.6742746533688084,0.35281832492255333
+Menū,Les serpents,Snakes,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+Menu ,Les affaires,Business,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+Mvɛt ,Haillon,Haillon,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+Ḿvɛ́t ,Sʼéclater,Burst,3,Mots à ton haut-haut,haut,haut,2,7,2,2,2,2.5852693361930044,-0.08984613238874531
+Ḿvɛ̄t ,Trembler,Tremble,4,Mots à ton haut-moyen,haut,moyen,2,7,2,1,2,1.8393113969248376,0.1308660151068586
+Ńchʉ̄ ,Repasser,Iron,4,Mots à ton haut-moyen,haut,moyen,2,7,2,1,2,1.8393113969248376,0.1308660151068586
+Nchʉ́ ,Saleté,Dirt,0,Mots tonals mixtes (bas-haut),bas,haut,2,6,0,2,6,0.8176412251675256,-0.0886059700686546
+Ńcʉ́ʼ ,Se metamorphoser,Metamorphose,3,Mots à ton haut-haut,haut,haut,2,7,2,2,2,2.5852693361930044,-0.08984613238874531
+Ńcʉ̄ʼ ,Tamiser,To sieve,4,Mots à ton haut-moyen,haut,moyen,2,7,2,1,2,1.8393113969248376,0.1308660151068586
+Ndap ,Fil,Thread,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+Ńdáp ,Sans  saveur,Be bland,3,Mots à ton haut-haut,haut,haut,2,7,2,2,2,2.5852693361930044,-0.08984613238874531
+Ńtí ,écrire,Write,3,Mots à ton haut-haut,haut,haut,2,6,2,2,2,2.0682903694576744,-0.3109794309402758
+Ńtī ,Découper,carve,4,Mots à ton haut-moyen,haut,moyen,2,6,2,1,1,1.3223324301895074,-0.09026728344467189
+Ntí ,Qualité,Quality,0,Mots tonals mixtes (bas-haut),bas,haut,2,5,0,2,6,0.3006622584321955,-0.309739268620185
+Ńzáʼ ,Couper,Cut,3,Mots à ton haut-haut,haut,haut,2,7,2,2,2,2.5852693361930044,-0.08984613238874531
+Ńzāʼ ,Vanner,Vanner,4,Mots à ton haut-moyen,haut,moyen,2,7,2,1,2,1.8393113969248376,0.1308660151068586
+Ŋkāp ,Argent,Money,0,Mots tonals mixtes (bas-haut),bas,moyen,2,6,0,1,5,0.07168328589935855,0.13210617742694933
+Ŋ́káp ,Ceuillir,Pick,3,Mots à ton haut-haut,haut,haut,2,7,2,2,2,2.5852693361930044,-0.08984613238874531
+Ŋ́kʉ̄p ,Creuser,Dig,4,Mots à ton haut-moyen,haut,moyen,2,7,2,1,2,1.8393113969248376,0.1308660151068586
+mba,Concession,Housing estate,7,Mots à ton bas-bas (longs),bas,bas,2,3,0,0,8,-2.225211553574798,-0.3105815707320381
+mbā,Foureau,Sheath,1,Mots à ton médian (bas-moyen),bas,moyen,2,4,0,1,4,-0.9622746475713013,-0.31016041967611163
+mbɔ,Avec/et (conjonction),with/and,7,Mots à ton bas-bas (longs),bas,bas,2,3,0,0,8,-2.225211553574798,-0.3105815707320381
+mbɔ̄,âme/Créateur / destin,soul/Creator/all (destiny),1,Mots à ton médian (bas-moyen),bas,moyen,2,4,0,1,4,-0.9622746475713013,-0.31016041967611163
+lecɔp,Empoisonner / Mettre un fetiche /diffamer, Poison/make a fetish of prohibition/defame,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+lecɔ̄p ,Aller tout droit,Go straight,0,Mots tonals mixtes (bas-haut),bas,moyen,2,7,0,1,5,0.5886622526346885,0.3532394759784799
+lecu',Aboiment/aboyer,barking/bark,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+lecū',Hacher/Casser/Fendre,Chop/Break/Split,0,Mots tonals mixtes (bas-haut),bas,moyen,2,6,0,1,5,0.07168328589935855,0.13210617742694933
+lecuŋ,Purger,To purge,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+lecūŋ,Faire un noeud / noeud héron,To tie a knot/heron knot,0,Mots tonals mixtes (bas-haut),bas,moyen,2,6,0,1,5,0.07168328589935855,0.13210617742694933
+ndo,Dessus/sommet/semence d'oignon/milieu du cran, Over/seed yam/Middle of the head,7,Mots à ton bas-bas (longs),bas,bas,2,3,0,0,8,-2.225211553574798,-0.3105815707320381
+ndō,Mari,Husband,1,Mots à ton médian (bas-moyen),bas,moyen,2,4,0,1,4,-0.9622746475713013,-0.31016041967611163
+lefa,Se tromper/avoir tort ,Be mistaken/Be wrong,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+lefā,Arroser/asperger,Spray/watch,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+lefá,Huit,Eight,0,Mots tonals mixtes (bas-haut),bas,haut,2,5,0,2,6,0.3006622584321955,-0.309739268620185
+lefak,Se parer d'un coup sec/briser, separate with a snap/break,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+lefāk,Jumeau,Twin,0,Mots tonals mixtes (bas-haut),bas,moyen,2,6,0,1,5,0.07168328589935855,0.13210617742694933
+lefaŋ,Tonnerre,Thunder,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+lefāŋ,Etre grand/large/s'agrandir/grossir/se vanter,Expand/arge (wide)/extended (wide)/stoop,0,Mots tonals mixtes (bas-haut),bas,moyen,2,6,0,1,5,0.07168328589935855,0.13210617742694933
+afē,Pression,Pressure,1,Mots à ton médian (bas-moyen),bas,moyen,2,4,0,1,4,-0.9622746475713013,-0.31016041967611163
+afe,Constipation,Constipation,7,Mots à ton bas-bas (longs),bas,bas,2,3,0,0,8,-2.225211553574798,-0.3105815707320381
+afé,Tibia,Shin,1,Mots à ton médian (bas-moyen),bas,haut,2,4,0,2,6,-0.2163167083031345,-0.5308725671717157
+lefem,Moisir/être sale,To mold/To be dirty,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+lefém ,Bois sacré de la forêt,Wood (forest) sacredness of chieftainship,0,Mots tonals mixtes (bas-haut),bas,haut,2,7,0,2,6,1.3346201919028555,0.1325273284828759
+lefēm,S'etouffer ,Choking,0,Mots tonals mixtes (bas-haut),bas,moyen,2,6,0,1,5,0.07168328589935855,0.13210617742694933
+afeŋ,Fausse termitière,Termite mound,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+aféŋ,Blessure,Injury,0,Mots tonals mixtes (bas-haut),bas,haut,2,5,0,2,6,0.3006622584321955,-0.309739268620185
+lefɛt,S'occuper d'une femme qui a accouché,Care for a woman who just gave birth,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+lefɛ̄t,Bourrer/boucher hermétiquement,Sealing it,0,Mots tonals mixtes (bas-haut),bas,moyen,2,6,0,1,5,0.07168328589935855,0.13210617742694933
+lefho,Asperger,To sprinkle,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+lefhō,Provenir /fouiller en profondeur,To come from/To delve deeply,0,Mots tonals mixtes (bas-haut),bas,moyen,2,6,0,1,5,0.07168328589935855,0.13210617742694933
+lefɔ,Royauté/Dynastie,Dynasty,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+lefɔ̄,être gras,Be bold,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+afu',Trouvaille,Find,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+afū',Vallée,Valley,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+legap,Distribuer,Distribute (leave),6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+ŋgap,Semaine,Week,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+ŋgāp ,Poule,Chicken,0,Mots tonals mixtes (bas-haut),bas,moyen,2,6,0,1,5,0.07168328589935855,0.13210617742694933
+legapté,Aisselle,Axilla,5,Mots atypiques,bas,bas,3,8,0,0,3,0.47146767819833707,13.075058554519677
+legapte,Repartir,Dispatche (leave),2,Mots atypiques,bas,bas,3,7,0,0,3,-0.04551128853699293,12.853925255968147
+ŋghi,Voix/son,Voice/Sound,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+nghī,Fumée,Smoke,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+ŋgwen,Rebord,Ledge surface,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+̀ŋgwéŋ,Récipient/ustensile en faisant office de mortier ou marmite,container/utensil serving as a mortar or pot,0,Mots tonals mixtes (bas-haut),bas,haut,2,7,0,2,6,1.3346201919028555,0.1325273284828759
+ŋgwɛ́t ,Manche de couteau /manche de matchette,Knife handle/matchet handle,0,Mots tonals mixtes (bas-haut),bas,haut,2,7,0,2,6,1.3346201919028555,0.1325273284828759
+ŋgwɛ̄t,Sorte d'igname(nom),Type of yam(name),0,Mots tonals mixtes (bas-haut),bas,moyen,2,6,0,1,5,0.07168328589935855,0.13210617742694933
+leká,Sifflet,Whistle,0,Mots tonals mixtes (bas-haut),bas,haut,2,5,0,2,6,0.3006622584321955,-0.309739268620185
+leka,Jurer,Swear,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+lekā,être fatigué|fatigue|mâcher,Be tired/Depression (fatigue)/Chew,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+lekak,Proférer des menaces/envisager avec enthousiasme,uttering threats/consider enthusiastically (project),6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+lekāk,Se rejouir/fêter/celébrer/ joie/fête,Celebrate/Joie,0,Mots tonals mixtes (bas-haut),bas,moyen,2,6,0,1,5,0.07168328589935855,0.13210617742694933
+ŋkak,Coiffure,Hairstyle,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+ŋkák,Arête,Arête,0,Mots tonals mixtes (bas-haut),bas,haut,2,5,0,2,6,0.3006622584321955,-0.309739268620185
+ŋka',Torche de bambou,Bamboo torch,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+ŋkā',Champ/plantatio ,Field/plantating,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+lekaŋ,S'approprier/choisir/claie/magie,Adopt/choose/clay/magic,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+lekāŋ,Quinquelliba/faire frie,Quinqueliba/make proud,0,Mots tonals mixtes (bas-haut),bas,moyen,2,6,0,1,5,0.07168328589935855,0.13210617742694933
+akem,Morceau,Fragment,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+akém,Négociation/arrangement/reconciliation,Negotiation/arrangement/reconciliation,0,Mots tonals mixtes (bas-haut),bas,haut,2,5,0,2,6,0.3006622584321955,-0.309739268620185
+lekhʉ̄,S'allumer/s'enflammer,Ignite,0,Mots tonals mixtes (bas-haut),bas,moyen,2,6,0,1,5,0.07168328589935855,0.13210617742694933
+lekhʉ,Le fillet de chasse| nasse,Hunting net/Trap.,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+lekiá,Zone géographique,Geographical area,0,Mots tonals mixtes (bas-haut),bas,haut,2,6,0,2,6,0.8176412251675256,-0.0886059700686546
+lekiā,Reclamer,Claim,0,Mots tonals mixtes (bas-haut),bas,moyen,2,6,0,1,5,0.07168328589935855,0.13210617742694933
+ŋkiŋ,Grenier,Loft,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+ŋkíŋ,Personne stérille,Sterile person,0,Mots tonals mixtes (bas-haut),bas,haut,2,5,0,2,6,0.3006622584321955,-0.309739268620185
+leko,Accuser sans preuve ,Accused (without proof),7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+lekō,Entrer/ arriver,Enter/arrive,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+lekok,Egrainer/déclancher,To shell/To trigger,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+lekōk,Se faire dorloter,To be spoiled,0,Mots tonals mixtes (bas-haut),bas,moyen,2,6,0,1,5,0.07168328589935855,0.13210617742694933
+lekɔ,Se prendre de quelq'un,take somebody (especially employment is in the imperative),7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+lekɔ̄,Eplucher /raser/sculpter,Peel/smash/sculpt,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+akɔ́',Dysenterie,Dysentery,0,Mots tonals mixtes (bas-haut),bas,haut,2,5,0,2,6,0.3006622584321955,-0.309739268620185
+akɔ',Sorte de tabouret traditionnel en bois à 3 pieds,kind of traditional wooden stool with three legs,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+akɔ̄',Echelle,Ladder,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+akup,Peau/écorce/epluchures,Skin/bark/splinters,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+akūp,Bambou de chine planté dans la cours à la veille des funerailles,china bamboo planted in the courtyard on the eve of funeral,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+lekʉp,Creuser avec force,Dig forcefully,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+lekʉ̄p,Décortiquer,To shell/To peel,0,Mots tonals mixtes (bas-haut),bas,moyen,2,6,0,1,5,0.07168328589935855,0.13210617742694933
+lekwɛ,Morteler/clouer,Lethal/Nail,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+lekwɛ̄, épaule,Shoulder,0,Mots tonals mixtes (bas-haut),bas,moyen,2,6,0,1,5,0.07168328589935855,0.13210617742694933
+lekwɛt,Bagarre/lutte,Fighting,6,Mots à ton bas-bas (courts),bas,bas,2,6,0,0,7,-0.6742746533688084,0.35281832492255333
+lekwɛ̄t,Colline/montagne,Hill/mountain,0,Mots tonals mixtes (bas-haut),bas,moyen,2,7,0,1,5,0.5886622526346885,0.3532394759784799
+lekyɛt,Collier special pour mère des jumeaux/Éclore,Special necklace for mother of twins/Hatch,6,Mots à ton bas-bas (courts),bas,bas,2,6,0,0,7,-0.6742746533688084,0.35281832492255333
+lekyɛ̄t,Sauter/filtrer/envahir,Skip/filter/invade,0,Mots tonals mixtes (bas-haut),bas,moyen,2,7,0,1,5,0.5886622526346885,0.3532394759784799
+ŋkyɛ̄t,Sorte de plante (tricalysia),A type of plant (tricalysia),0,Mots tonals mixtes (bas-haut),bas,moyen,2,6,0,1,5,0.07168328589935855,0.13210617742694933
+ŋkyɛt,Sorte de natte de paravant/Sautiller trier,A sort of front mat,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+lela,Pleurer,To cry,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+lelā,Faire cuire,Cooking,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+lelém,énorme tamtam qu'on trouve à la chefferie,Huge drum found at the chief's residence,0,Mots tonals mixtes (bas-haut),bas,haut,2,6,0,2,6,0.8176412251675256,-0.0886059700686546
+lelem,Dégager une mauvaise odeur,Giving off a bad smell,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+lelo,Faire chaud/être chaud,To make hot/to be hot,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+lelō,Mordre/être plein/être tranchant,Bite/be full/be sharp,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+lélo,Variété d'épice,Variety of spice,4,Mots à ton haut-moyen,haut,bas,2,5,2,0,1,0.0593955241860106,-0.09068843450059846
+lelɔk ,"S'approprier /s'emporter/ confisquer/ avoir des rapports sexuels, pour un homme","To take/To  confiscate/to have sexual intercourse, for a man",6,Mots à ton bas-bas (courts),bas,bas,2,6,0,0,7,-0.6742746533688084,0.35281832492255333
+lelɔ̄k,Sommeil,Sleep,0,Mots tonals mixtes (bas-haut),bas,moyen,2,6,0,1,5,0.07168328589935855,0.13210617742694933
+alɔ',́Endicape physique,Physically disabled,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+alɔ̄',Défaut/Nervosité/fâcherie,Fault/Nervousness/Anger,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+lelu,S'enfler/être excité,Swelling/Being excited,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+lelū,Pleuvoir,To rain,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+lelu' ,"Fleurir(bananier, palmier, cocotier)",palm,6,Mots à ton bas-bas (courts),bas,bas,2,6,0,0,7,-0.6742746533688084,0.35281832492255333
+lelū',Cuillière /Fouiller /creuser,Spoon /Stir /crease,0,Mots tonals mixtes (bas-haut),bas,moyen,2,6,0,1,5,0.07168328589935855,0.13210617742694933
+alúŋ,Association,Association,0,Mots tonals mixtes (bas-haut),bas,haut,2,5,0,2,6,0.3006622584321955,-0.309739268620185
+alūŋ,Variété d'igname,Yam variety,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+lelúŋ,Instrument de musique,Musical instrument,0,Mots tonals mixtes (bas-haut),bas,haut,2,6,0,2,6,0.8176412251675256,-0.0886059700686546
+lelūŋ,Faire chaud/être chaud,Mourn,0,Mots tonals mixtes (bas-haut),bas,moyen,2,6,0,1,5,0.07168328589935855,0.13210617742694933
+lemak,Terminer,To finish,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+lemāk,Broder/marquer,Embroidery/marking,0,Mots tonals mixtes (bas-haut),bas,moyen,2,6,0,1,5,0.07168328589935855,0.13210617742694933
+lepap,Aile,Wing,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+lepāp,Chauffer,To heat,0,Mots tonals mixtes (bas-haut),bas,moyen,2,6,0,1,5,0.07168328589935855,0.13210617742694933
+lepé,Loi,Law,0,Mots tonals mixtes (bas-haut),bas,haut,2,5,0,2,6,0.3006622584321955,-0.309739268620185
+lepe,Monter/grimper,Climbing,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+lepē,Sein mamelle/cauris,Udder/Breast,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+apiŋ,Réponse,Answer,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+apíŋ,Paille/Chaume,Straw/ Thatch,0,Mots tonals mixtes (bas-haut),bas,haut,2,5,0,2,6,0.3006622584321955,-0.309739268620185
+atá,Noix,Nuts,1,Mots à ton médian (bas-moyen),bas,haut,2,4,0,2,6,-0.2163167083031345,-0.5308725671717157
+atā,Précipice/piège/fosse ,Precipice/Trap/Pit,1,Mots à ton médian (bas-moyen),bas,moyen,2,4,0,1,4,-0.9622746475713013,-0.31016041967611163
+atwɛ́t,Variété de champignon comestible,Variety of edible fungus,0,Mots tonals mixtes (bas-haut),bas,haut,2,6,0,2,6,0.8176412251675256,-0.0886059700686546
+atwɛt,Propreté,Cleanliness,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+ńtsi ,Découper,To cut out,4,Mots à ton haut-moyen,haut,bas,2,6,2,0,1,0.5763744909213405,0.13044486405093206
+ńtswɛt,être maladroit,Be clumsy,4,Mots à ton haut-moyen,haut,bas,2,7,2,0,1,1.0933534576566706,0.35157816260246255
+ńtswɛ́t,Oindre/embaumer/avoir la vie sauve,anoint/To embalm/To have your life saved,3,Mots à ton haut-haut,haut,haut,2,8,2,2,2,3.1022483029283343,0.13128716616278516
+mvhō,Chèvre,Goat,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+ḿvhó,être cuit à point,Be cooked to perfection,3,Mots à ton haut-haut,haut,haut,2,6,2,2,2,2.0682903694576744,-0.3109794309402758
+ńzá,Abonder,Abound,3,Mots à ton haut-haut,haut,haut,2,5,2,2,2,1.5513114027223442,-0.5321127294918063
+nza,Hache,Axe,7,Mots à ton bas-bas (longs),bas,bas,2,3,0,0,8,-2.225211553574798,-0.3105815707320381
+ńza',Vanner,To winnow,4,Mots à ton haut-moyen,haut,bas,2,5,2,0,1,0.0593955241860106,-0.09068843450059846
+ńzá',Couper,To cut,3,Mots à ton haut-haut,haut,haut,2,6,2,2,2,2.0682903694576744,-0.3109794309402758
+nzém,Nuit/obscurité,Nigh/Darkness,0,Mots tonals mixtes (bas-haut),bas,haut,2,5,0,2,6,0.3006622584321955,-0.309739268620185
+nzem,Derrière,Behind,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+lezen,Hernie,Hernia,6,Mots à ton bas-bas (courts),bas,bas,2,5,0,0,7,-1.1912536201041384,0.13168502637102275
+lezēn,Danser,To dance,0,Mots tonals mixtes (bas-haut),bas,moyen,2,6,0,1,5,0.07168328589935855,0.13210617742694933
+nzeŋ,Testicule,Testicles,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777
+nzéŋ,Rive,Bank,0,Mots tonals mixtes (bas-haut),bas,haut,2,5,0,2,6,0.3006622584321955,-0.309739268620185
+nzɔ̄ŋ,Crayon à bille/crayon ordinaire/épine,Ballpoint pen,1,Mots à ton médian (bas-moyen),bas,moyen,2,5,0,1,4,-0.4452956808359714,-0.08902712112458117
+nzɔŋ,"Malfaiteur,Embuscade,Terroriste",Ambush,7,Mots à ton bas-bas (longs),bas,bas,2,4,0,0,8,-1.7082325868394683,-0.08944827218050777

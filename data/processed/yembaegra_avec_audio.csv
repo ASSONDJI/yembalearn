@@ -1,0 +1,61 @@
+WordId,Yemba,Phonetique,French,English,CentreId,Centre_FR,Centre_EN,audio_path
+1,Mbeŋ,Mbǝŋ,La pluie,The rain,1,La nature,The nature,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI1/W1/spkr_65_word_1_occ_1_ci_1_l_3.wav
+2,Mbīŋ,Mbǝŋ,La forêt,The forest,1,La nature,The nature,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI1/W2/spkr_33_word_2_occ_1_ci_1_l_3.wav
+3,Míá ntshi,Míá tse,La rivière,A river,1,La nature,The nature,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI1/W3/spkr_23_word_3_occ_1_ci_1_l_3.wav
+4,Lekwɛ̄t,Lekwɛ̄t,La montagne,A mountain,1,La nature,The nature,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI1/W4/spkr_25_word_4_occ_1_ci_1_l_3.wav
+5,Meŋwɛ́’tsāŋ,Mǝŋwɛ́’tsāŋ,Le chat,A cat,1,La nature,The nature,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI1/W5/spkr_61_word_5_occ_1_ci_1_l_3.wav
+6,Nzenzhɛ,Nzǝnzhɛ,la mouche,A fly,1,La nature,The nature,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI1/W6/spkr_13_word_6_occ_1_ci_1_l_3.wav
+7,Nu,Nu,Le soleil,The sun,1,La nature,The nature,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI1/W7/spkr_33_word_7_occ_1_ci_1_l_3.wav
+8,Ŋgāp,Ŋgāp,La poule,The hen,1,La nature,The nature,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI1/W8/spkr_20_word_8_occ_1_ci_1_l_3.wav
+9,Ŋkā’,Ŋkā’,La plantation,The plantation,2,"Le village, La ville","The village, the city",data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI2/W9/spkr_60_word_9_occ_1_ci_2_l_3.wav
+10,Aphíɛ ntsō,Aphíɛ ntsō,Le semis,Sowing,2,"Le village, La ville","The village, the city",data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI2/W10/spkr_23_word_10_occ_1_ci_2_l_3.wav
+11,Mɔ nzhɛ,Mɔ nzhɛ,La piste,Track,2,"Le village, La ville","The village, the city",data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI2/W11/spkr_28_word_11_occ_1_ci_2_l_3.wav
+12,Lefa’-Ntsō,Lǝfa’-Ntsō,La récolte,The harvest,2,"Le village, La ville","The village, the city",data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI2/W12/spkr_66_word_12_occ_1_ci_2_l_3.wav
+13,Nzhɛ nchʉ-Nchʉ,Nzhɛ nchʉ-Nchʉ,Le goudron,Tar,2,"Le village, La ville","The village, the city",data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI2/W13/spkr_56_word_13_occ_1_ci_2_l_3.wav
+14,Ŋgya meŋwa’ne,Ŋgya mǝŋwa’ne,La librairie,The book store,2,"Le village, La ville","The village, the city",data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI2/W14/spkr_39_word_14_occ_1_ci_2_l_3.wav
+15,Mba ŋgɔpna apaka alā’,Mba ŋgɔpna ,La préfecture,Prefecture,2,"Le village, La ville","The village, the city",data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI2/W15/spkr_55_word_15_occ_1_ci_2_l_3.wav
+16,Ŋgya ntshi lepā,Ŋgya ntshi lǝpā,La bureautique,An office,2,"Le village, La ville","The village, the city",data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI2/W16/spkr_22_word_16_occ_1_ci_2_l_3.wav
+17,Menu ŋgɔpna,Mǝnu ŋgɔpna,Les services administratifs,Administrative services,2,"Le village, La ville","The village, the city",data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI2/W17/spkr_47_word_17_occ_1_ci_2_l_3.wav
+18,Ŋgya asikúu,Ŋgya asikúu ,La salle de classe,The classroom,3,L'école,School,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI3/W18/spkr_44_word_18_occ_1_ci_3_l_3.wav
+19,Akɛtte atii,Akɛtte ,Le cahier,A notebook,3,L'école,School,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI3/W19/spkr_13_word_19_occ_1_ci_3_l_3.wav
+20,Nzi’nɛ,Nzi’nɛ,L’enseignant,The teacher,3,L'école,School,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI3/W20/spkr_29_word_20_occ_1_ci_3_l_3.wav
+21,Sɛ́h alaŋa,Sɛ́h alaŋa,Le tableau noir,The blackboard,3,L'école,School,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI3/W21/spkr_6_word_21_occ_1_ci_3_l_3.wav
+22,Mbuɔ́,Mbuɔ́,La craie,The chalk,3,L'école,School,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI3/W22/spkr_10_word_22_occ_1_ci_3_l_3.wav
+23,Akia,Akia,La règle graduée,A graduated ruler,3,L'école,School,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI3/W23/spkr_42_word_23_occ_1_ci_3_l_3.wav
+24,Aŋwa’ne,Aŋwa’ne,Le livre,The book,3,L'école,School,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI3/W24/spkr_11_word_24_occ_1_ci_3_l_3.wav
+25,Atetá azwiite,Atetá azwiite,La cours de récréation,The playground,3,L'école,School,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI3/W25/spkr_47_word_25_occ_1_ci_3_l_3.wav
+26,Aŋŋɛtte hániaŋ,Aŋŋɛtte hániaŋ,La mécanique,The mecanic,4,Les métiers,The professions,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI4/W26/spkr_28_word_26_occ_1_ci_4_l_3.wav
+27,Ŋkɔ’ɔ́ lɔ́kta,Ŋkɔ’ɔ́ lɔ́kta,La médecine,Medicine,4,Les métiers,The professions,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI4/W27/spkr_10_word_27_occ_1_ci_4_l_3.wav
+28,Ajʉ’ɛ́ ŋgɔ̄ŋ,Ajʉ’ɛ́ ŋgɔ̄ŋ,L’agriculture,Agriculture,4,Les métiers,The professions,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI4/W28/spkr_24_word_28_occ_1_ci_4_l_3.wav
+29,Ashuŋɔ,Ashuŋɔ,La conduite,The driving,4,Les métiers,The professions,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI4/W29/spkr_30_word_29_occ_1_ci_4_l_3.wav
+30,Afa’a Téla,Afa’a Téla,La couture,Sewing,4,Les métiers,The professions,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI4/W30/spkr_32_word_30_occ_1_ci_4_l_3.wav
+31,Lekɔ metsō,Lǝkɔ metsō,L’artisanat,Craftsmanship,4,Les métiers,The professions,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI4/W31/spkr_4_word_31_occ_1_ci_4_l_3.wav
+32,Ŋkɔɔ́ athū,Ŋkɔɔ́ athū,La coiffure,The hairstyle,4,Les métiers,The professions,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI4/W32/spkr_63_word_32_occ_1_ci_4_l_3.wav
+33,Aneŋɛ mena,Anǝŋɛ mena,L'élevage,Livestock,4,Les métiers,The professions,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI4/W33/spkr_45_word_33_occ_1_ci_4_l_3.wav
+34,Mba Letshíɛ́ metúa,Mba Letshíɛ́ metúa,La gare routière,The bus station,5,Les voyages,The travels,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI5/W34/spkr_53_word_34_occ_1_ci_5_l_3.wav
+35,Ŋgya leziŋ,Ŋgya leziŋ,Le bus,A bus,5,Les voyages,The travels,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI5/W35/spkr_9_word_35_occ_1_ci_5_l_3.wav
+36,Mba letshiɛ́ metúa lephū,Mba letshiɛ́ metúa lephū,L'aéroport,The airport,5,Les voyages,The travels,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI5/W36/spkr_46_word_36_occ_1_ci_5_l_3.wav
+37,Metúa Ntshi,Metúa Ntshi,Le bateau,A boat,5,Les voyages,The travels,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI5/W37/spkr_40_word_37_occ_1_ci_5_l_3.wav
+38,Mba letshiɛ́ metúa ntshi,Mba letshiɛ́ metúa ntshi,Le port,A port,5,Les voyages,The travels,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI5/W38/spkr_66_word_38_occ_1_ci_5_l_3.wav
+39,Kwáŋ mé ntǝ̄,Kwáŋ,La moto,A motorcycle,5,Les voyages,The travels,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI5/W39/spkr_18_word_39_occ_1_ci_5_l_3.wav
+40,Metúa,Metúa,La voiture,A car,5,Les voyages,The travels,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI5/W40/spkr_34_word_40_occ_1_ci_5_l_3.wav
+41,Metúa lephū,Metúa lephū,L’avion,The plane,5,Les voyages,The travels,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI5/W41/spkr_59_word_41_occ_1_ci_5_l_3.wav
+42,Mbaŋa afho,Mbaŋa afho,Le comprimé,One tablet,6,La santé,The health,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI6/W42/spkr_20_word_42_occ_1_ci_6_l_3.wav
+43,Leswiá’ Lɔ́kta,Leswiá’ Lɔ́kta,Une seringue,A needle,6,La santé,The health,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI6/W43/spkr_32_word_43_occ_1_ci_6_l_3.wav
+44,Ayɛt-eféŋ,Ayɛt-efǝŋ,Un sparadrap,A plaster,6,La santé,The health,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI6/W44/spkr_52_word_44_occ_1_ci_6_l_3.wav
+45,Mɔ lɔ́kta,Mɔ lɔ́kta,L’infirmier,The nurse,6,La santé,The health,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI6/W45/spkr_23_word_45_occ_1_ci_6_l_3.wav
+46,Míá Lɔ́kta,Míá Lɔ́kta,Un médecin,Doctor,6,La santé,The health,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI6/W46/spkr_54_word_46_occ_1_ci_6_l_3.wav
+47,Akɛttɛ afho,Akɛttɛ afho,L'ordonnance,The order,6,La santé,The health,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI6/W47/spkr_14_word_47_occ_1_ci_6_l_3.wav
+48,Kamɛlɛ,Kamɛlɛ,La vaccination,The vaccination,6,La santé,The health,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI6/W48/spkr_68_word_48_occ_1_ci_6_l_3.wav
+49,Mbalɔŋ,Mbalɔŋ,Un ballon,A ball,7,Sports et Loisirs,Sports and Hobbies,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI7/W49/spkr_6_word_49_occ_1_ci_7_l_3.wav
+50,Leká,Lǝká,Un sifflet,A whistle,7,Sports et Loisirs,Sports and Hobbies,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI7/W50/spkr_9_word_50_occ_1_ci_7_l_3.wav
+51,Ntǝm mbalɔŋ,Ntem mbalɔŋ,Un joueur,A player,7,Sports et Loisirs,Sports and Hobbies,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI7/W51/spkr_19_word_51_occ_1_ci_7_l_3.wav
+52,Ntɔŋ lǝká,Ntɔŋ leká,L’arbitre,The referee,7,Sports et Loisirs,Sports and Hobbies,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI7/W52/spkr_49_word_52_occ_1_ci_7_l_3.wav
+53,Mbalɔŋ mbū,Mbalɔŋ mbū,Le handball,Handball,7,Sports et Loisirs,Sports and Hobbies,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI7/W53/spkr_38_word_53_occ_1_ci_7_l_3.wav
+54,Elaŋ mbalɔŋ,Elaŋ mbalɔŋ,Une paire de godasse,A pair of shoes,7,Sports et Loisirs,Sports and Hobbies,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI7/W54/spkr_28_word_54_occ_1_ci_7_l_3.wav
+55,Atetá aka’te mbalɔŋ,Atetá aka’te mbalɔŋ,Un stade,A stadium,7,Sports et Loisirs,Sports and Hobbies,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI7/W55/spkr_64_word_55_occ_1_ci_7_l_3.wav
+56,Nzhɛ lekʉʉ,Nzhɛ lekʉʉ,La piste de course,The race track,7,Sports et Loisirs,Sports and Hobbies,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI7/W56/spkr_5_word_56_occ_1_ci_7_l_3.wav
+57,Atsá’,Atsá’,La Terre,Earth,8,Dans l'espace,In space,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI8/W57/spkr_57_word_57_occ_1_ci_8_l_3.wav
+58,Menēk saŋ,Mǝnēk saŋ,Les étoiles,The stars,8,Dans l'espace,In space,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI8/W58/spkr_34_word_58_occ_1_ci_8_l_3.wav
+59,Saŋ,Saŋ,La lune,The moon,8,Dans l'espace,In space,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI8/W59/spkr_25_word_59_occ_1_ci_8_l_3.wav
+60,Ŋgɔŋ atsetsá’,Ŋgɔŋ atsetsá’,La planète,The planet,8,Dans l'espace,In space,data/raw/yembaegra/YembaEGRA/YembaEGRA/audio/CI8/W60/spkr_18_word_60_occ_1_ci_8_l_3.wav

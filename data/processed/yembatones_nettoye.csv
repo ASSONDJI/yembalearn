@@ -1,0 +1,341 @@
+WordId,Yemba,French,English,GroupeId,Syllabe 1,Tone 1,Syllabe 2,Tone 2,Syllabe 3,Tone 3,Tone 1(english),Tone 2(english),nb_syllabes,tone1_num,tone2_num,tone3_num
+1,Apa,Le sac,Bag,1,a,bas,pa,bas,aucune,aucune,low,low,2,0,0.0,-1
+2,Apā,Le taro,Taro,1,a,bas,pā,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+3,Apá,Le battant de la porte,Door leaf,1,a,bas,pá,haut,aucune,aucune,low,high,2,0,2.0,-1
+4,Api,La pourriture,Decay,2,a,bas,pi,bas,aucune,aucune,low,low,2,0,0.0,-1
+5,Apī,Le totem,The totem,2,a,bas,pī,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+6,Atswɛt,le champs,The fields,3,a,bas,tswɛt,bas,aucune,aucune,low,low,2,0,0.0,-1
+7,Atswɛ́t,le glumeau du taro,Lumps,3,a,bas,tswɛ́t,haut,aucune,aucune,low,high,2,0,2.0,-1
+8,Afu',La chance,Luck,4,a,bas,fu',bas,aucune,aucune,low,low,2,0,0.0,-1
+9,Afū',Une vallée,A valley,4,a,bas,fū',moyen,aucune,aucune,low,mid,2,0,1.0,-1
+10,Afho,Le remède,The cure,5,a,bas,fho,bas,aucune,aucune,low,low,2,0,0.0,-1
+11,afhō,Le groupement Bafou,The Bafou group,5,a,bas,fhō,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+12,Aka,Réunion secrete,Secret meeting,6,a,bas,ka,bas,aucune,aucune,low,low,2,0,0.0,-1
+13,Aká,Arbreà feuille ponceuse,Sander leaf tree,6,a,bas,ká,haut,aucune,aucune,low,mid,2,0,2.0,-1
+14,Atu',Retard de croissance,Growth retardation,7,a,bas,tu',bas,aucune,aucune,low,mid,2,0,0.0,-1
+15,Atú',Une bosse sur le dos,A bump on the back,7,a,bas,tú',haut,aucune,aucune,low,high,2,0,2.0,-1
+16,Atū',La boite,The box,7,a,bas,tū',moyen,aucune,aucune,low,mid,2,0,1.0,-1
+17,Mbap,La viande,Meat,8,m,bas,bap,bas,aucune,aucune,low,low,2,0,0.0,-1
+18,Ḿbáp,Ramolir au feu,Soften over fire,8,m,haut,báp,haut,aucune,aucune,high,high,2,2,2.0,-1
+19,Mbūŋ,Le pauvre,The poor,9,m,bas,būŋ,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+20,Ḿbúŋ,être pauvre,To be poor,9,m,haut,búŋ,haut,aucune,aucune,high,high,2,2,2.0,-1
+21,Mbɛt,Le pancréa,The pancreas,10,m,bas,bɛt,bas,aucune,aucune,low,low,2,0,0.0,-1
+22,Ḿbɛ́t,Traiter une maladie,Treat an illness,10,m,haut,bɛ́t,haut,aucune,aucune,high,high,2,2,2.0,-1
+23,Ḿbɛ̄t,Porter sur le dos,Carry on the back,10,m,haut,bɛ̄t,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+24,Ḿbɔ́k,Avoir peur,Be afraid,11,m,haut,bɔ́k,haut,aucune,aucune,high,high,2,2,2.0,-1
+25,Ḿbɔ̄k ,Oindre avec exagération,Anoint with exaggeration,11,m,haut,bɔ̄k ,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+26,Mbhʉ̄,Le chien,The dog,12,m,bas,bhʉ̄,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+27,Ḿbhʉ́,Annoncer,Announce,12,m,haut,bhʉ́,haut,aucune,aucune,high,high,2,2,2.0,-1
+28,Mbhi,Baton utilisé pour la semence,Stick used for seed,13,m,bas,bhi,bas,aucune,aucune,mid,low,2,0,0.0,-1
+29,Ḿbhī,Semer,Sow,13,m,haut,bhī,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+30,Ḿbhí,Dimunuer la chaleur de l'eau,Reduce the heat of the water,13,m,haut,bhí,haut,aucune,aucune,high,high,2,2,2.0,-1
+31,Mbeŋ,La pluie,The rain,14,m,bas,beŋ,bas,aucune,aucune,low,low,2,0,0.0,-1
+32,Mbēŋ,Le trou des narines,The nostril hole,14,m,bas,bēŋ,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+33,Ḿbēŋ,Lécher,Lick,14,m,haut,bēŋ,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+34,Mbǝ,Le tronc,Trunk,15,m,bas,bǝ,bas,aucune,aucune,low,low,2,0,0.0,-1
+35,Ḿbǝ̄,Monter,Mount,15,m,haut,bǝ̄,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+36,Mbǝ̄,Les seins,Breasts,15,m,bas,bǝ̄,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+37,Mbi,les foies,Livers,16,m,bas,bi,bas,aucune,aucune,low,low,2,0,0.0,-1
+38,Ḿbī,Tailler à bout pointu,Cut to pointy tip,16,m,haut,bī,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+39,Ḿbí,Se perdre,To get lost,16,m,haut,bí,haut,aucune,aucune,high,high,2,2,2.0,-1
+40,Mbí,L'ingredient principale d'un remède,The main ingredient of a remedy,16,m,bas,bí,haut,aucune,aucune,low,high,2,0,2.0,-1
+41,Mbīŋ,La forêt,The forest,17,m,bas,bīŋ,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+42,Ḿbīŋ ,Révenir,To come back,17,m,haut,bīŋ,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+43,Mbaŋ,Le noyau,The core,18,m,bas,baŋ,bas,aucune,aucune,low,low,2,0,0.0,-1
+44,Ḿbāŋ,Mûrir,Mature,18,m,haut,bāŋ,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+45,̄Mbo,Les œufs,Eggs,19,m,bas,bo,bas,aucune,aucune,low,low,2,0,0.0,-1
+46,Ḿbō,Rencontrer/être complet,Meet/be complete,19,m,haut,bō,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+47,Mbɛ,Sorte de maladie zonale,Kind of zonal disease,20,m,bas,bɛ,bas,aucune,aucune,low,low,2,0,0.0,-1
+48,Mbɛ̄,Les laves d'hannetton,Chafer larvae,20,m,bas,bɛ̄,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+49,Ḿbɛ́,Ramasser ou prendre,Pick up or take,20,m,haut,bɛ́,haut,aucune,aucune,high,high,2,2,2.0,-1
+50,Ndaŋ,L'impératif/fermeté,The imperative/firmness,21,n,bas,daŋ,bas,aucune,aucune,low,low,2,0,0.0,-1
+51,Ndāŋ,la boite cylindrique,the cylindrical box,21,n,bas,dāŋ,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+52,Ńdáŋ,Aller au positif,Go positive,21,n,haut,dáŋ,haut,aucune,aucune,high,high,2,2,2.0,-1
+53,Ndeŋ,Le bambou,Bamboo,22,n,bas,deŋ,bas,aucune,aucune,low,low,2,0,0.0,-1
+54,Ńdēŋ,Vigner,Vine,22,n,haut,dēŋ,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+55,Ńdéŋ,Aller sans destination,Going without a destination,22,n,haut,déŋ,haut,aucune,aucune,high,high,2,2,2.0,-1
+56,Ndu,Le marigot,The backwater,23,n,bas,du,bas,aucune,aucune,low,low,2,0,0.0,-1
+57,Ńdū,S'exciter/gonfler,Get excited/puff up,23,n,haut,dū,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+58,Ndʉɔ,Le sexe de la femme,The woman's sex,24,n,bas,dʉɔ,bas,aucune,aucune,low,low,2,0,0.0,-1
+59,Ndʉɔ̄,Sorte de chauve-souris/le singulier  cʼest andʉ̄ɔ ,Kind of bat/the singular is andʉ̄ɔ,24,n,bas,dʉɔ̄,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+60,Ńdʉɔ́,Se heurter et être blesser par  un morceau d'arbre,Hitting and being injured by a piece of tree,24,n,haut,dʉɔ́,haut,aucune,aucune,high,high,2,2,2.0,-1
+61,Ndo,Le sommet,The top,25,n,bas,do,bas,aucune,aucune,mid,mid,2,0,0.0,-1
+62,Ndō,Le mari,The husband,25,n,bas,dō,moyen,aucune,aucune,mid,mid,2,0,1.0,-1
+63,Ńdó,Croquer,Crunch,25,n,haut,dó,haut,aucune,aucune,high,high,2,2,2.0,-1
+64,Ńdó,Chauffer,Heat,25,n,haut,dó,haut,aucune,aucune,high,high,2,2,2.0,-1
+65,Ndɔ,La malédiction,The curse,26,n,bas,dɔ,bas,aucune,aucune,mid,low,2,0,0.0,-1
+66,Ndɔ̄,La quemande,The begging,26,n,bas,dɔ̄,moyen,aucune,aucune,mid,mid,2,0,1.0,-1
+67,Ńdɔ́,Démander,Ask,26,n,haut,dɔ́,haut,aucune,aucune,high,high,2,2,2.0,-1
+68,Ndɛ,Les grellots,The bells,27,n,bas,dɛ,bas,aucune,aucune,mid,low,2,0,0.0,-1
+69,Ńdɛ̄,Passer / faire avec lenteur,Pass / do slowly,27,n,haut,dɛ̄,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+70,Ńdɛ̄',Répondre de ses actes ,Answer for your actions,149,n,haut,dɛ̄',moyen,aucune,aucune,high,mid,2,2,1.0,-1
+71,Ńdɛ́',ne(marque de negation absolue),Not,149,n,haut,dɛ́',haut,aucune,aucune,high,high,2,2,2.0,-1
+72,Ndɔ̄ŋ,La boite,The box,28,n,bas,dɔ̄ŋ,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+73,Ndɔ́ŋ,Le paresseux,Lazy,28,n,bas,dɔ́ŋ,haut,aucune,aucune,low,high,2,0,2.0,-1
+74,Ńdɔ́ŋ,être gluant,To be slimy,28,n,haut,dɔ́ŋ,haut,aucune,aucune,high,high,2,2,2.0,-1
+75,Ndʉ',Le tambour en forme de statuette,The statuette-shaped drum,29,n,bas,dʉ',bas,aucune,aucune,low,low,2,0,0.0,-1
+76,Ńdʉ̄',Refuser,Refuse,29,n,haut,dʉ̄',moyen,aucune,aucune,high,mid,2,2,1.0,-1
+77,Ndǝ,Le vampire,The vampire,30,n,bas,dǝ,bas,aucune,aucune,low,low,2,0,0.0,-1
+78,Ńdǝ̄,être sucré,To be sweet,30,n,haut,dǝ̄,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+79,Ńdǝ́,Raisonner,Reason,30,n,haut,dǝ́,haut,aucune,aucune,high,high,2,2,2.0,-1
+80,Ńda,Patience,Patience,31,n,haut,da,bas,aucune,aucune,high,low,2,2,0.0,-1
+81,Ńdā,Pleurer,Cry,31,n,haut,dā,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+82,Ńdá,Préparer,Cook,31,n,haut,dá,haut,aucune,aucune,high,high,2,2,2.0,-1
+83,Nta,La branche d'arbre,The tree branch,32,n,bas,ta,bas,aucune,aucune,low,low,2,0,0.0,-1
+84,Ntā,La cuisse,Thigh,32,n,bas,tā,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+85,Ńtá,Déviner,Guess,32,n,haut,tá,haut,aucune,aucune,high,high,2,2,2.0,-1
+86,Ńtā,Caller / rester definitivement,Call/stay definitely,32,n,haut,tā,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+87,Ntaŋ,La cambuse,Galley,33,n,bas,taŋ,bas,aucune,aucune,low,low,2,0,0.0,-1
+88,Ńtāŋ,Résister,Resist,33,n,haut,tāŋ,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+89,Ńtáŋ,Marchander/négocier le pris,Haggle/negotiate the price,33,n,haut,táŋ,haut,aucune,aucune,high,high,2,2,2.0,-1
+90,Ńtɔ́,Soutenir avec un tuteur,Defend with a tutor,34,n,haut,tɔ́,haut,aucune,aucune,high,high,2,2,2.0,-1
+91,Ntɔ̄,Une des trois pierre du foyer,One of the three hearth stones,34,n,bas,tɔ̄,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+92,Ńtɔ̄,Bruler,Burn,34,n,haut,tɔ̄,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+93,Ntɔɔ,Le brûleur,The burner,35,n,bas,tɔɔ,bas,aucune,aucune,low,low,2,0,0.0,-1
+94,Ntɔŋ,Le bourgeon/cordon ombilical,The bud/Umbilical cord,36,n,bas,tɔŋ,bas,aucune,aucune,low,low,2,0,0.0,-1
+95,Ntɔ̄ŋ,Le cou,The neck,36,n,bas,tɔ̄ŋ,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+96,Ńtɔ́ŋ,Lire / encore appeler,Read / call again,36,n,haut,tɔ́ŋ,haut,aucune,aucune,high,high,2,2,2.0,-1
+97,Ntā',Le porte monnaie,wallet,37,n,bas,tā',moyen,aucune,aucune,low,mid,2,0,1.0,-1
+98,Ńtā',Fouiller,Dig,37,n,haut,tā',moyen,aucune,aucune,high,mid,2,2,1.0,-1
+99,Ńtá',Déborder quelqu'un en route,Pass someone on the road,37,n,haut,tá',haut,aucune,aucune,high,high,2,2,2.0,-1
+100,Ntǝ̄,Le coeur,The heart,38,n,bas,tǝ̄,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+101,Ńtǝ̄,Avoir la force / encore dure,Have the strength / still hard,38,n,haut,tǝ̄,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+102,Ntɛ̄,Morceau de baton pour fouetter,Piece of stick for whipping,39,n,bas,tɛ̄,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+103,Ńtɛ̄,Traiter / guerir quelqu'un,Treat/heal someone,39,n,haut,tɛ̄,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+104,Ntɛ́ɛ́,Barrière invisible contre les sorcier,Invisible barrier against sorcerers,39,n,bas,tɛ́ɛ́,haut,aucune,aucune,low,high,2,0,2.0,-1
+105,Ńtɔ́k,Passer à un endroit,Skip to a location,40,n,haut,tɔ́k,haut,aucune,aucune,high,high,2,2,2.0,-1
+106,Ncuŋ,Purger quelqu'un,Purge someone,41,n,bas,cuŋ,bas,aucune,aucune,low,low,2,0,0.0,-1
+107,Ńcúŋ,Attacher en noeud,Tie in a knot,41,n,haut,cúŋ,haut,aucune,aucune,high,high,2,2,2.0,-1
+108,Ncu,La guerre,The war,42,n,bas,cu,bas,aucune,aucune,low,low,2,0,0.0,-1
+109,Ncū,L'entrée du marché,Market entrance,42,n,bas,cū,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+110,Ńcú,Déscendre une colline,Go down a hill,42,n,haut,cú,haut,aucune,aucune,high,high,2,2,2.0,-1
+111,Ncɔ',La Peure /le perreux,Fear,43,n,bas,cɔ',bas,aucune,aucune,low,low,2,0,0.0,-1
+112,Ńcɔ̄',Tremper dans la sauce / le fait d'avoir peur,Dip in sauce/Be afraid,43,n,haut,cɔ̄',moyen,aucune,aucune,high,mid,2,2,1.0,-1
+113,Ńcɔ̄k,Se gater,Go bad,44,n,haut,cɔ̄k,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+114,Ńcɔ́k,Gronder,Scold,44,n,haut,cɔ́k,haut,aucune,aucune,high,high,2,2,2.0,-1
+115,Ncɔ̄k,Les grondements,The rumblings,44,n,bas,cɔ̄k,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+116,Ntsɔ',Les cheveux,The hair,45,n,bas,tsɔ',bas,aucune,aucune,low,low,2,0,0.0,-1
+117,Ńtsɔ́' ,Ouvrir,Open,45,n,haut,tsɔ́' ,haut,aucune,aucune,high,high,2,2,2.0,-1
+118,Ńtsók,Piquer,Poke,46,n,haut,tsók,haut,aucune,aucune,high,high,2,2,2.0,-1
+119,Ńtsōk,Cracher,Spit,46,n,haut,tsōk,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+120,Ntswhi,L'homonyme,The namesake,47,n,bas,tswhi,bas,aucune,aucune,low,low,2,0,0.0,-1
+121,Ńtswhí,Grandir,To grow,47,n,haut,tswhí,haut,aucune,aucune,high,high,2,2,2.0,-1
+122,Ńtswhī,Donner un nom,Give a name,47,n,haut,tswhī,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+123,Ntshi,L'eau,Water,48,n,bas,tshi,bas,aucune,aucune,low,low,2,0,0.0,-1
+124,Ńtshí,S'arreter,To halt,48,n,haut,tshí,haut,aucune,aucune,high,high,2,2,2.0,-1
+125,Ntshí,La taille / la distance,Size/distance,48,n,bas,tshí,haut,aucune,aucune,low,high,2,0,2.0,-1
+126,Ntshɛ,Le beau père,Step-father,49,n,bas,tshɛ,bas,aucune,aucune,low,low,2,0,0.0,-1
+127,Ntshɛ́,L'orphelinage,The orphanage,49,n,bas,tshɛ́,haut,aucune,aucune,low,high,2,0,2.0,-1
+128,Ńtshɛ̄,Semer en repiquant,Transplanting seeds,49,n,haut,tshɛ̄,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+129,Ntsɔ́ŋ,Le bandit,The bandit,50,n,bas,tsɔ́ŋ,haut,aucune,aucune,low,high,2,0,2.0,-1
+130,Ńtsɔ́ŋ,Faire l'amour à une femme,Making love to a woman,50,n,haut,tsɔ́ŋ,haut,aucune,aucune,high,high,2,2,2.0,-1
+131,Ntswīŋ,Le bois,Wood,51,n,bas,tswīŋ,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+132,Ńtswīŋ,Maudire / le fait de porter un accoutrement pour une  danse précise,Curse/To the holding of dance,51,n,haut,tswīŋ,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+133,Ntsap,Un tour,A round,52,n,bas,tsap,bas,aucune,aucune,low,low,2,0,0.0,-1
+134,Ńtsáp,Rester sans accoucher ou douter de,Unable to procreate,52,n,haut,tsáp,haut,aucune,aucune,high,high,2,2,2.0,-1
+135,Ńtsāp,Douter de,Doubt,52,n,haut,tsāp,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+136,Ntsem,La confidentialité,Confidentiality,53,n,bas,tsem,bas,aucune,aucune,low,low,2,0,0.0,-1
+137,Ńtsēm,Melanger,Mix,53,n,haut,tsēm,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+138,Ntsɔp,La dizaine,The dozen,54,n,bas,tsɔp,bas,aucune,aucune,low,low,2,0,0.0,-1
+139,Ńtsɔ̄p,Féticher un cadavre,Fetishize a corpse,54,n,haut,tsɔ̄p,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+140,Ńtēm,Cogner avec le marteau,Hitting with the hammer,55,n,haut,tēm,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+141,Ńtém,Cogner avec un angin,Hitting with an angina,55,n,haut,tém,haut,aucune,aucune,high,high,2,2,2.0,-1
+142,Nzɔŋ,Le téroriste,The terrorist,56,n,bas,zɔŋ,bas,aucune,aucune,low,low,2,0,0.0,-1
+143,Nzɔ̄ŋ,Le bic ou le  ou le morceau d'arbre pointu,The pen or the pointed piece of tree,56,n,bas,zɔ̄ŋ,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+144,Ńzɔ́ŋ,Rater une cible,Miss a target,56,n,haut,zɔ́ŋ,haut,aucune,aucune,high,high,2,2,2.0,-1
+145,Ńzɔ̄ŋ,Discuter une portion,Discuss a portion,56,n,haut,zɔ̄ŋ,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+146,Nzáŋ,Le balafon,The balafon,57,n,bas,záŋ,haut,aucune,aucune,low,high,2,0,2.0,-1
+147,Ńzāŋ,Dimunuer les feuilles sur un epi de Maïs,Reduce the leaves on an ear of corn,57,n,haut,zāŋ,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+148,Nzeŋ,Le penis /les noyaux du pénis,The penis/the nuclei of the penis,58,n,bas,zeŋ,bas,aucune,aucune,low,low,2,0,0.0,-1
+149,Nzēŋ,Les Noms,The names,58,n,bas,zēŋ,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+150,Ńzēŋ,Tourner pour rendre solide,Turn to make solid,58,n,haut,zēŋ,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+151,Ńzéŋ,Danser,To dance,58,n,haut,zéŋ,haut,aucune,aucune,high,high,2,2,2.0,-1
+156,Sésá,Les ciseaux,Scissors,61,Sé,haut,sá,haut,aucune,aucune,high,high,2,2,2.0,-1
+157,Sésā,Insecte coupeuse,Cutting insect,61,Sé,haut,sā,moyen,aucune,aucune,mid,mid,2,2,1.0,-1
+158,Ésā',Arracher,Snatch,62,É,haut,sā',moyen,aucune,aucune,high,mid,2,2,1.0,-1
+159,Ésá',Germer,Germinate,62,É,haut,sá',haut,aucune,aucune,high,high,2,2,2.0,-1
+160,Lekwɛt,Lutte,Fight,63,Le,bas,kwɛt,bas,aucune,aucune,low,low,2,0,0.0,-1
+161,Lekwɛ̄t,Montagne,Mountain,63,Le,bas,kwɛ̄t,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+162,Lelūŋ,Porter le deuil,Mourn,64,Le,bas,lūŋ,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+163,Lelúŋ,Radio,Radio,64,Le,bas,lúŋ,haut,aucune,aucune,low,high,2,0,2.0,-1
+164,Lepé,Loi,Law,65,Le,bas,pé,haut,aucune,aucune,low,high,2,0,2.0,-1
+165,Lepe ,Monter,Mount,65,Le,bas,pe,bas,aucune,aucune,low,low,2,0,0.0,-1
+166,Lepē,Sein,Breast,65,Le,bas,pē,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+167,Lepfū' ,Découper,Cut up,66,Le,bas,pfū' ,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+168,Lepfu',Mortier,Mortar,66,Le,bas,pfu',bas,aucune,aucune,low,low,2,0,0.0,-1
+169,Lesɔŋ ,Dent,Tooth,67,Le,bas,sɔŋ ,bas,aucune,aucune,low,low,2,0,0.0,-1
+170,Lesɔ̄ŋ ,Goutière,Gutter,67,Le,bas,sɔ̄ŋ ,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+171,Leta ,Caler,Stall,68,Le,bas,ta ,bas,aucune,aucune,low,low,2,0,0.0,-1
+172,Letā ,Déviner,Guess,68,Le,bas,tā ,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+173,Letá ,Piège,Trap,68,Le,bas,tá ,haut,aucune,aucune,low,high,2,0,2.0,-1
+174,Letɔ̄ŋ  ,Lire,To read,69,Le,bas,tɔ̄ŋ  ,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+175,Letɔŋ ,Nombril,Navel,69,Le,bas,tɔŋ ,bas,aucune,aucune,low,low,2,0,0.0,-1
+176,Letɔ́ŋ ,Plume,Feather,69,Le,bas,tɔ́ŋ ,haut,aucune,aucune,low,high,2,0,2.0,-1
+177,Lewhʉ̄ ,Deuil,Grief,70,le,bas,whʉ̄ ,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+178,Lewhʉ ,Tomber ,To fall,70,Le,bas,whʉ ,bas,aucune,aucune,low,low,2,0,0.0,-1
+179,Ḿbāʼ ,Basculer,To fall over,71,m,haut,bāʼ ,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+180,Mbāʼ ,Brousse,Bush,71,m,bas,bāʼ ,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+181,Ḿbáʼ ,Tisser,Weave,71,m,haut,báʼ ,haut,aucune,aucune,high,high,2,2,2.0,-1
+182,Mefɔ̄ ,Graisse,Fat,72,Me,bas,fɔ̄ ,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+183,Mefɔ ,Les chefs,Chiefs,72,Me,bas,fɔ ,bas,aucune,aucune,low,low,2,0,0.0,-1
+184,Meláŋ ,Les chaussures ,Shoes,73,Me,bas,láŋ ,haut,aucune,aucune,low,high,2,0,2.0,-1
+185,Melaŋ ,Potion fait à base dʼune herbe,special paste for some traditional rites,73,Me,bas,laŋ ,bas,aucune,aucune,low,low,2,0,0.0,-1
+186,Menū,Les serpents,Snakes,74,Me,bas,nū,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+187,Menu ,Les affaires,Business,74,Me,bas,nu ,bas,aucune,aucune,low,low,2,0,0.0,-1
+188,Mvɛt ,Haillon,Haillon,75,M,bas,vɛt,bas,aucune,aucune,low,low,2,0,0.0,-1
+189,Ḿvɛ́t ,Sʼéclater,Burst,75,M,haut,vɛ́t ,haut,aucune,aucune,high,high,2,2,2.0,-1
+190,Ḿvɛ̄t ,Trembler,Tremble,75,M,haut,vɛ̄t ,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+191,Ńchʉ̄ ,Repasser,Iron,76,N,haut,chʉ̄ ,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+192,Nchʉ́ ,Saleté,Dirt,76,N,bas,chʉ́ ,haut,aucune,aucune,low,high,2,0,2.0,-1
+193,Ńcʉ́ʼ ,Se metamorphoser,Metamorphose,77,N,haut,cʉ́ʼ ,haut,aucune,aucune,high,high,2,2,2.0,-1
+194,Ńcʉ̄ʼ ,Tamiser,To sieve,77,N,haut,cʉ̄ʼ ,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+195,Ndap ,Fil,Thread,78,N,bas,dap,bas,aucune,aucune,low,low,2,0,0.0,-1
+196,Ńdáp ,Sans  saveur,Be bland,78,N,haut,dáp ,haut,aucune,aucune,high,high,2,2,2.0,-1
+197,Ńtí ,écrire,Write,79,N,haut,tí ,haut,aucune,aucune,high,high,2,2,2.0,-1
+198,Ńtī ,Découper,carve,79,N,haut,tī ,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+199,Ntí ,Qualité,Quality,79,N,bas,tí ,haut,aucune,aucune,low,high,2,0,2.0,-1
+200,Ńzáʼ ,Couper,Cut,80,N,haut,záʼ ,haut,aucune,aucune,high,high,2,2,2.0,-1
+201,Ńzāʼ ,Vanner,Vanner,80,N,haut,zāʼ ,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+202,Ŋkāp ,Argent,Money,81,N,bas,kāp ,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+203,Ŋ́káp ,Ceuillir,Pick,81,N,haut,káp ,haut,aucune,aucune,high,high,2,2,2.0,-1
+204,Ŋ́kʉ̄p ,Creuser,Dig,82,Ŋ́,haut,kʉ̄p ,moyen,aucune,aucune,high,mid,2,2,1.0,-1
+205,Seŋ ,Oiseau,Bird,83,Seŋ ,bas,,,aucune,aucune,low,mid,1,0,,-1
+206,Séŋ ,Gourdin,Bludgeon,83,Séŋ ,haut,,,aucune,aucune,high,mid,1,2,,-1
+207,mba,Concession,Housing estate,84,m ,bas,ba,bas,aucune,aucune,low,low,2,0,0.0,-1
+208,mbā,Foureau,Sheath,84,m,bas,bā,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+209,mbɔ,Avec/et (conjonction),with/and,85,m,bas,bɔ,bas,aucune,aucune,low,low,2,0,0.0,-1
+210,mbɔ,Boule,Ball,85,m,bas,bɔ,bas,aucune,aucune,low,low,2,0,0.0,-1
+211,mbɔ̄,âme/Créateur / destin,soul/Creator/all (destiny),85,m,bas,bɔ̄,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+212,lecɔp,Empoisonner / Mettre un fetiche /diffamer, Poison/make a fetish of prohibition/defame,86,le,bas,cɔp,bas,aucune,aucune,low,low,2,0,0.0,-1
+213,lecɔ̄p ,Aller tout droit,Go straight,86,le,bas,cɔ̄p ,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+214,lecu',Aboiment/aboyer,barking/bark,87,le,bas,cu',bas,aucune,aucune,low,low,2,0,0.0,-1
+215,lecū',Hacher/Casser/Fendre,Chop/Break/Split,87,Le,bas,cū',moyen,aucune,aucune,low,mid,2,0,1.0,-1
+216,lecuŋ,Purger,To purge,88,Le,bas,cuŋ,bas,aucune,aucune,low,low,2,0,0.0,-1
+217,lecūŋ,Faire un noeud / noeud héron,To tie a knot/heron knot,88,Le,bas,cūŋ,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+218,ndo,Dessus/sommet/semence d'oignon/milieu du cran, Over/seed yam/Middle of the head,89,n,bas,do,bas,aucune,aucune,low,low,2,0,0.0,-1
+219,ndō,Mari,Husband,89,n,bas,dō,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+220,lefa,Se tromper/avoir tort ,Be mistaken/Be wrong,90,Le,bas,fa ,bas,aucune,aucune,low,low,2,0,0.0,-1
+221,lefā,Arroser/asperger,Spray/watch,90,le,bas,fā,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+222,lefá,Huit,Eight,90,Le,bas,fá,haut,aucune,aucune,low,high,2,0,2.0,-1
+223,lefak,Se parer d'un coup sec/briser, separate with a snap/break,91,Le,bas,fak,bas,aucune,aucune,low,low,2,0,0.0,-1
+224,lefāk,Jumeau,Twin,91,Le,bas,fāk,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+225,lefaŋ,Tonnerre,Thunder,92,Le,bas,faŋ,bas,aucune,aucune,low,low,2,0,0.0,-1
+226,lefāŋ,Etre grand/large/s'agrandir/grossir/se vanter,Expand/arge (wide)/extended (wide)/stoop,92,Le,bas,fāŋ,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+227,afē,Pression,Pressure,93,a,bas,fē,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+228,afe,Constipation,Constipation,93,a,bas,fe,bas,aucune,aucune,low,low,2,0,0.0,-1
+229,afé,Tibia,Shin,93,a,bas,fé,haut,aucune,aucune,low,high,2,0,2.0,-1
+230,lefem,Moisir/être sale,To mold/To be dirty,94,le,bas,fem,bas,aucune,aucune,low,low,2,0,0.0,-1
+231,lefém ,Bois sacré de la forêt,Wood (forest) sacredness of chieftainship,94,Le,bas,fém ,haut,aucune,aucune,low,high,2,0,2.0,-1
+232,lefēm,S'etouffer ,Choking,94,Le,bas,fēm,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+233,afeŋ,Fausse termitière,Termite mound,95,a,bas,feŋ,bas,aucune,aucune,low,low,2,0,0.0,-1
+234,aféŋ,Blessure,Injury,95,a,bas,féŋ,haut,aucune,aucune,low,high,2,0,2.0,-1
+235,lefɛt,S'occuper d'une femme qui a accouché,Care for a woman who just gave birth,96,Le,bas,fɛt,bas,aucune,aucune,low,low,2,0,0.0,-1
+236,lefɛ̄t,Bourrer/boucher hermétiquement,Sealing it,96,Le,bas,fɛ̄t,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+237,lefho,Asperger,To sprinkle,97,Le,bas,fho,bas,aucune,aucune,low,low,2,0,0.0,-1
+238,lefhō,Provenir /fouiller en profondeur,To come from/To delve deeply,97,Le,bas,fhō,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+239,lefɔ,Royauté/Dynastie,Dynasty,98,Le,bas,fɔ,bas,aucune,aucune,low,low,2,0,0.0,-1
+240,lefɔ̄,être gras,Be bold,98,Le,bas,fɔ̄,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+241,afu',Trouvaille,Find,99,a,bas,fu',bas,aucune,aucune,low,low,2,0,0.0,-1
+242,afū',Vallée,Valley,99,a,bas,fū',moyen,aucune,aucune,low,mid,2,0,1.0,-1
+243,legap,Distribuer,Distribute (leave),100,Le,bas,gap,bas,aucune,aucune,low,low,2,0,0.0,-1
+244,ŋgap,Semaine,Week,101,ŋ,bas,gap,bas,aucune,aucune,low,low,2,0,0.0,-1
+245,ŋgāp ,Poule,Chicken,101,ŋ,bas,gāp ,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+246,legapté,Aisselle,Axilla,102,le,bas,gap,bas,té,haut,low,low,3,0,0.0,2
+247,legapte,Repartir,Dispatche (leave),102,Le,bas,gap,bas,te,bas,low,low,3,0,0.0,0
+248,ŋghi,Voix/son,Voice/Sound,103,ŋ,bas,ghi,bas,aucune,aucune,low,low,2,0,0.0,-1
+249,nghī,Fumée,Smoke,103,ŋ,bas,ghī,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+250,ŋgwen,Rebord,Ledge surface,104,ŋ,bas,gwen,bas,aucune,aucune,low,low,2,0,0.0,-1
+251,̀ŋgwéŋ,Récipient/ustensile en faisant office de mortier ou marmite,container/utensil serving as a mortar or pot,104,ŋ,bas,gwéŋ,haut,aucune,aucune,low,high,2,0,2.0,-1
+252,ŋgwɛ́t ,Manche de couteau /manche de matchette,Knife handle/matchet handle,105,ŋ,bas,gwɛ́t ,haut,aucune,aucune,low,high,2,0,2.0,-1
+253,ŋgwɛ̄t,Sorte d'igname(nom),Type of yam(name),105,ŋ,bas,gwɛ̄t,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+254,leká,Sifflet,Whistle,106,Le,bas,ká,haut,aucune,aucune,low,high,2,0,2.0,-1
+255,leka,Jurer,Swear,106,Le,bas,ka,bas,aucune,aucune,low,low,2,0,0.0,-1
+256,lekā,être fatigué|fatigue|mâcher,Be tired/Depression (fatigue)/Chew,106,Le,bas,kā,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+257,lekak,Proférer des menaces/envisager avec enthousiasme,uttering threats/consider enthusiastically (project),107,Le,bas,kak,bas,aucune,aucune,low,low,2,0,0.0,-1
+258,lekāk,Se rejouir/fêter/celébrer/ joie/fête,Celebrate/Joie,107,Le,bas,kāk,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+259,ŋkak,Coiffure,Hairstyle,108,ŋ,bas,kak,bas,aucune,aucune,low,low,2,0,0.0,-1
+260,ŋkák,Arête,Arête,108,ŋ,bas,kák,haut,aucune,aucune,low,high,2,0,2.0,-1
+261,ŋka',Torche de bambou,Bamboo torch,109,ŋ,bas,ka',bas,aucune,aucune,low,low,2,0,0.0,-1
+262,ŋkā',Champ/plantatio ,Field/plantating,109,ŋ,bas,kā',moyen,aucune,aucune,low,mid,2,0,1.0,-1
+263,lekaŋ,S'approprier/choisir/claie/magie,Adopt/choose/clay/magic,110,Le,bas,kaŋ,bas,aucune,aucune,low,low,2,0,0.0,-1
+264,lekāŋ,Quinquelliba/faire frie,Quinqueliba/make proud,110,Le,bas,kāŋ,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+265,akem,Morceau,Fragment,111,a,bas,kem,bas,aucune,aucune,low,low,2,0,0.0,-1
+266,akém,Négociation/arrangement/reconciliation,Negotiation/arrangement/reconciliation,111,a,bas,kém,haut,aucune,aucune,low,high,2,0,2.0,-1
+267,lekhʉ̄,S'allumer/s'enflammer,Ignite,112,Le,bas,khʉ̄,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+268,lekhʉ,Le fillet de chasse| nasse,Hunting net/Trap.,112,Le,bas,khʉ,bas,aucune,aucune,low,low,2,0,0.0,-1
+269,lekiá,Zone géographique,Geographical area,113,Le,bas,kiá,haut,aucune,aucune,low,high,2,0,2.0,-1
+270,lekiā,Reclamer,Claim,113,Le,bas,kiā,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+271,ŋkiŋ,Grenier,Loft,114,ŋ,bas,kiŋ,bas,aucune,aucune,low,low,2,0,0.0,-1
+272,ŋkíŋ,Personne stérille,Sterile person,114,ŋ,bas,kíŋ,haut,aucune,aucune,low,high,2,0,2.0,-1
+273,leko,Accuser sans preuve ,Accused (without proof),115,Le,bas,ko,bas,aucune,aucune,low,low,2,0,0.0,-1
+274,lekō,Entrer/ arriver,Enter/arrive,115,Le,bas,kō,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+275,lekok,Egrainer/déclancher,To shell/To trigger,116,Le,bas,kok,bas,aucune,aucune,low,low,2,0,0.0,-1
+276,lekōk,Se faire dorloter,To be spoiled,116,Le,bas,kōk,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+277,lekɔ,Se prendre de quelq'un,take somebody (especially employment is in the imperative),117,Le,bas,kɔ,bas,aucune,aucune,low,low,2,0,0.0,-1
+278,lekɔ̄,Eplucher /raser/sculpter,Peel/smash/sculpt,117,Le,bas,kɔ̄,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+279,akɔ́',Dysenterie,Dysentery,118,a,bas,kɔ́',haut,aucune,aucune,low,high,2,0,2.0,-1
+280,akɔ',Sorte de tabouret traditionnel en bois à 3 pieds,kind of traditional wooden stool with three legs,118,a,bas,kɔ',bas,aucune,aucune,low,low,2,0,0.0,-1
+281,akɔ̄',Echelle,Ladder,118,a,bas,kɔ̄',moyen,aucune,aucune,low,mid,2,0,1.0,-1
+282,akup,Peau/écorce/epluchures,Skin/bark/splinters,119,a,bas,kup,bas,aucune,aucune,low,low,2,0,0.0,-1
+283,akūp,Bambou de chine planté dans la cours à la veille des funerailles,china bamboo planted in the courtyard on the eve of funeral,119,a,bas,kūp,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+284,lekʉp,Creuser avec force,Dig forcefully,120,Le,bas,kup,bas,aucune,aucune,low,low,2,0,0.0,-1
+285,lekʉ̄p,Décortiquer,To shell/To peel,120,Le,bas,kūp,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+286,lekwɛ,Morteler/clouer,Lethal/Nail,121,Le,bas,kwɛ,bas,aucune,aucune,low,low,2,0,0.0,-1
+287,lekwɛ̄, épaule,Shoulder,121,Le,bas,kwɛ̄,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+288,lekwɛt,Bagarre/lutte,Fighting,122,Le,bas,kwɛt,bas,aucune,aucune,low,low,2,0,0.0,-1
+289,lekwɛ̄t,Colline/montagne,Hill/mountain,122,Le,bas,kwɛ̄t,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+290,lekwɛ̄t,Attacher/construire,Attach/build,122,Le,bas,kwɛ̄t,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+291,lekyɛt,Collier special pour mère des jumeaux/Éclore,Special necklace for mother of twins/Hatch,123,Le,bas,kyɛt,bas,aucune,aucune,low,low,2,0,0.0,-1
+292,lekyɛ̄t,Sauter/filtrer/envahir,Skip/filter/invade,123,Le,bas,kyɛ̄t,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+293,ŋkyɛ̄t,Sorte de plante (tricalysia),A type of plant (tricalysia),124,ŋ,bas,kyɛ̄t,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+294,ŋkyɛt,Sorte de natte de paravant/Sautiller trier,A sort of front mat,124,ŋ,bas,kyɛt,bas,aucune,aucune,low,low,2,0,0.0,-1
+295,lela,Pleurer,To cry,125,Le,bas,la,bas,aucune,aucune,low,low,2,0,0.0,-1
+296,lelā,Faire cuire,Cooking,125,Le,bas,lā,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+297,lelém,énorme tamtam qu'on trouve à la chefferie,Huge drum found at the chief's residence,126,Le,bas,lém,haut,aucune,aucune,low,high,2,0,2.0,-1
+298,lelem,Dégager une mauvaise odeur,Giving off a bad smell,126,Le,bas,lem,bas,aucune,aucune,low,low,2,0,0.0,-1
+299,lelo,Faire chaud/être chaud,To make hot/to be hot,127,Le,bas,lo,bas,aucune,aucune,low,low,2,0,0.0,-1
+300,lelō,Mordre/être plein/être tranchant,Bite/be full/be sharp,127,Le,bas,lō,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+301,lélo,Variété d'épice,Variety of spice,127,lé,haut,lo,bas,aucune,aucune,high,low,2,2,0.0,-1
+302,lelɔk ,"S'approprier /s'emporter/ confisquer/ avoir des rapports sexuels, pour un homme","To take/To  confiscate/to have sexual intercourse, for a man",128,Le,bas,lɔk ,bas,aucune,aucune,low,low,2,0,0.0,-1
+303,lelɔ̄k,Sommeil,Sleep,128,Le,bas,lɔ̄k,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+304,alɔ',́Endicape physique,Physically disabled,129,a,bas,lɔ',bas,aucune,aucune,low,low,2,0,0.0,-1
+305,alɔ̄',Défaut/Nervosité/fâcherie,Fault/Nervousness/Anger,129,a,bas,lɔ̄',moyen,aucune,aucune,low,mid,2,0,1.0,-1
+306,lelu,S'enfler/être excité,Swelling/Being excited,130,Le,bas,lu,bas,aucune,aucune,low,low,2,0,0.0,-1
+307,lelū,Pleuvoir,To rain,130,Le,bas,lū,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+308,lelu' ,"Fleurir(bananier, palmier, cocotier)",palm,131,Le,bas,lu' ,bas,aucune,aucune,low,low,2,0,0.0,-1
+309,lelū',Cuillière /Fouiller /creuser,Spoon /Stir /crease,131,Le,bas,lū',moyen,aucune,aucune,low,mid,2,0,1.0,-1
+310,alúŋ,Association,Association,132,a,bas,lúŋ,haut,aucune,aucune,low,high,2,0,2.0,-1
+311,alūŋ,Variété d'igname,Yam variety,132,a,bas,lūŋ,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+312,lelúŋ,Instrument de musique,Musical instrument,133,Le,bas,lúŋ,haut,aucune,aucune,low,high,2,0,2.0,-1
+313,lelūŋ,Faire chaud/être chaud,Mourn,133,Le,bas,lūŋ,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+314,lemak,Terminer,To finish,134,Le,bas,mak,bas,aucune,aucune,low,low,2,0,0.0,-1
+315,lemāk,Broder/marquer,Embroidery/marking,134,Le,bas,māk,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+316,lepap,Aile,Wing,135,Le,bas,pap,bas,aucune,aucune,low,low,2,0,0.0,-1
+317,lepāp,Chauffer,To heat,135,Le,bas,pāp,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+318,lepé,Loi,Law,136,Le,bas,pé,haut,aucune,aucune,low,high,2,0,2.0,-1
+319,lepe,Monter/grimper,Climbing,136,Le,bas,pe,bas,aucune,aucune,low,low,2,0,0.0,-1
+320,lepē,Sein mamelle/cauris,Udder/Breast,136,Le,bas,pē,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+321,apiŋ,Réponse,Answer,137,a,bas,piŋ,bas,aucune,aucune,low,low,2,0,0.0,-1
+322,apíŋ,Paille/Chaume,Straw/ Thatch,137,a,bas,píŋ,haut,aucune,aucune,low,high,2,0,2.0,-1
+323,atá,Noix,Nuts,138,a,bas,tá,haut,aucune,aucune,low,high,2,0,2.0,-1
+324,atā,Précipice/piège/fosse ,Precipice/Trap/Pit,138,a,bas,tā,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+325,atwɛ́t,Variété de champignon comestible,Variety of edible fungus,139,a,bas,twɛ́t,haut,aucune,aucune,low,high,2,0,2.0,-1
+326,atwɛt,Propreté,Cleanliness,139,a,bas,twɛt,bas,aucune,aucune,low,low,2,0,0.0,-1
+327,ńtsi ,Découper,To cut out,140,n,haut,tsi ,bas,aucune,aucune,high,low,2,2,0.0,-1
+328,ńtsi ,être volubile,Be verbose,140,n,haut,tsi ,bas,aucune,aucune,high,low,2,2,0.0,-1
+329,ńtswɛt,être maladroit,Be clumsy,141,ń,haut,tswɛt,bas,aucune,aucune,high,low,2,2,0.0,-1
+330,ńtswɛ́t,Oindre/embaumer/avoir la vie sauve,anoint/To embalm/To have your life saved,141,ń,haut,tswɛ́t,haut,aucune,aucune,high,high,2,2,2.0,-1
+331,mvhō,Chèvre,Goat,142,m,bas,vhō,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+332,ḿvhó,être cuit à point,Be cooked to perfection,142,m,haut,vhó,haut,aucune,aucune,high,high,2,2,2.0,-1
+333,ńzá,Abonder,Abound,143,ń,haut,zá,haut,aucune,aucune,high,high,2,2,2.0,-1
+334,nza,Hache,Axe,143,n,bas,za,bas,aucune,aucune,low,low,2,0,0.0,-1
+335,ńza',Vanner,To winnow,144,n,haut,za',bas,aucune,aucune,high,low,2,2,0.0,-1
+336,ńzá',Couper,To cut,144,n,haut,zá',haut,aucune,aucune,high,high,2,2,2.0,-1
+337,nzém,Nuit/obscurité,Nigh/Darkness,145,n,bas,zém,haut,aucune,aucune,low,high,2,0,2.0,-1
+338,nzem,Derrière,Behind,145,n,bas,zem,bas,aucune,aucune,low,low,2,0,0.0,-1
+339,lezen,Hernie,Hernia,146,le,bas,zen,bas,aucune,aucune,low,low,2,0,0.0,-1
+340,lezēn,Danser,To dance,146,le,bas,zēn,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+341,nzeŋ,Testicule,Testicles,147,n,bas,zeŋ,bas,aucune,aucune,low,low,2,0,0.0,-1
+342,nzéŋ,Rive,Bank,147,n,bas,zéŋ,haut,aucune,aucune,low,high,2,0,2.0,-1
+343,nzɔ̄ŋ,Crayon à bille/crayon ordinaire/épine,Ballpoint pen,148,n,bas,zɔ̄ŋ,moyen,aucune,aucune,low,mid,2,0,1.0,-1
+344,nzɔŋ,"Malfaiteur,Embuscade,Terroriste",Ambush,148,n,bas,zɔŋ,bas,aucune,aucune,low,low,2,0,0.0,-1

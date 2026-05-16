@@ -1,0 +1,25 @@
+# Datasets bruts (trop lourds)
+data/raw/
+
+# Fichiers ZIP
+*.zip
+
+# Garder uniquement les données traitées
+!data/processed/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environnements
+venv/
+.env
+
+# Système
+.DS_Store
+Thumbs.db
